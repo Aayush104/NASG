@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Environment & secrets (never commit live credentials)
+.env
+.env.local
+.env.*.local
+backend/_api-subdomain-htaccess/
+databases/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

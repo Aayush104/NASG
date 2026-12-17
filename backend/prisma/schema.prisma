@@ -1,0 +1,299 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model ActivityLogs {
+  Id          Int       @id(map: "PK_ActivityLogs") @default(autoincrement())
+  Action      String
+  Module      String
+  Description String
+  Actor       String
+  CreatedAt   DateTime  @db.Timestamptz(6)
+  UpdatedAt   DateTime  @db.Timestamptz(6)
+  IsDeleted   Boolean
+  DeletedAt   DateTime? @db.Timestamptz(6)
+  CreatedBy   String?
+  UpdatedBy   String?
+}
+
+model Announcements {
+  Id               Int       @id(map: "PK_Announcements") @default(autoincrement())
+  Title            String
+  Description      String
+  AnnouncementDate DateTime  @db.Timestamptz(6)
+  Priority         Int
+  AttachmentUrl    String?
+  StartDate        DateTime? @db.Timestamptz(6)
+  EndDate          DateTime? @db.Timestamptz(6)
+  Status           Int
+  CreatedAt        DateTime  @db.Timestamptz(6)
+  UpdatedAt        DateTime  @db.Timestamptz(6)
+  IsDeleted        Boolean
+  DeletedAt        DateTime? @db.Timestamptz(6)
+  CreatedBy        String?
+  UpdatedBy        String?
+}
+
+model AspNetRoleClaims {
+  Id          Int         @id(map: "PK_AspNetRoleClaims") @default(autoincrement())
+  RoleId      String
+  ClaimType   String?
+  ClaimValue  String?
+  AspNetRoles AspNetRoles @relation(fields: [RoleId], references: [Id], onDelete: Cascade, onUpdate: NoAction, map: "FK_AspNetRoleClaims_AspNetRoles_RoleId")
+
+  @@index([RoleId], map: "IX_AspNetRoleClaims_RoleId")
+}
+
+model AspNetRoles {
+  Id               String             @id(map: "PK_AspNetRoles")
+  Name             String?            @db.VarChar(256)
+  NormalizedName   String?            @unique(map: "RoleNameIndex") @db.VarChar(256)
+  ConcurrencyStamp String?
+  AspNetRoleClaims AspNetRoleClaims[]
+  AspNetUserRoles  AspNetUserRoles[]
+}
+
+model AspNetUserClaims {
+  Id          Int         @id(map: "PK_AspNetUserClaims") @default(autoincrement())
+  UserId      String
+  ClaimType   String?
+  ClaimValue  String?
+  AspNetUsers AspNetUsers @relation(fields: [UserId], references: [Id], onDelete: Cascade, onUpdate: NoAction, map: "FK_AspNetUserClaims_AspNetUsers_UserId")
+
+  @@index([UserId], map: "IX_AspNetUserClaims_UserId")
+}
+
+model AspNetUserLogins {
+  LoginProvider       String
+  ProviderKey         String
+  ProviderDisplayName String?
+  UserId              String
+  AspNetUsers         AspNetUsers @relation(fields: [UserId], references: [Id], onDelete: Cascade, onUpdate: NoAction, map: "FK_AspNetUserLogins_AspNetUsers_UserId")
+
+  @@id([LoginProvider, ProviderKey], map: "PK_AspNetUserLogins")
+  @@index([UserId], map: "IX_AspNetUserLogins_UserId")
+}
+
+model AspNetUserRoles {
+  UserId      String
+  RoleId      String
+  AspNetRoles AspNetRoles @relation(fields: [RoleId], references: [Id], onDelete: Cascade, onUpdate: NoAction, map: "FK_AspNetUserRoles_AspNetRoles_RoleId")
+  AspNetUsers AspNetUsers @relation(fields: [UserId], references: [Id], onDelete: Cascade, onUpdate: NoAction, map: "FK_AspNetUserRoles_AspNetUsers_UserId")
+
+  @@id([UserId, RoleId], map: "PK_AspNetUserRoles")
+  @@index([RoleId], map: "IX_AspNetUserRoles_RoleId")
+}
+
+model AspNetUserTokens {
+  UserId        String
+  LoginProvider String
+  Name          String
+  Value         String?
+  AspNetUsers   AspNetUsers @relation(fields: [UserId], references: [Id], onDelete: Cascade, onUpdate: NoAction, map: "FK_AspNetUserTokens_AspNetUsers_UserId")
+
+  @@id([UserId, LoginProvider, Name], map: "PK_AspNetUserTokens")
+}
+
+model AspNetUsers {
+  Id                   String             @id(map: "PK_AspNetUsers")
+  FullName             String
+  IsActive             Boolean
+  LastLoginAt          DateTime?          @db.Timestamptz(6)
+  UserName             String?            @db.VarChar(256)
+  NormalizedUserName   String?            @unique(map: "UserNameIndex") @db.VarChar(256)
+  Email                String?            @db.VarChar(256)
+  NormalizedEmail      String?            @db.VarChar(256)
+  EmailConfirmed       Boolean
+  PasswordHash         String?
+  SecurityStamp        String?
+  ConcurrencyStamp     String?
+  PhoneNumber          String?
+  PhoneNumberConfirmed Boolean
+  TwoFactorEnabled     Boolean
+  LockoutEnd           DateTime?          @db.Timestamptz(6)
+  LockoutEnabled       Boolean
+  AccessFailedCount    Int
+  Address              String?
+  CreatedAt            DateTime           @default(now()) @db.Timestamptz(6)
+  AspNetUserClaims     AspNetUserClaims[]
+  AspNetUserLogins     AspNetUserLogins[]
+  AspNetUserRoles      AspNetUserRoles[]
+  AspNetUserTokens     AspNetUserTokens[]
+
+  @@index([NormalizedEmail], map: "EmailIndex")
+}
+
+model Blogs {
+  Id             Int       @id(map: "PK_Blogs") @default(autoincrement())
+  Title          String
+  Slug           String    @unique(map: "IX_Blogs_Slug")
+  FeaturedImage  String?
+  Author         String
+  Category       String
+  Tags           String?
+  Content        String
+  SeoTitle       String?
+  SeoDescription String?
+  PublishDate    DateTime? @db.Timestamptz(6)
+  Status         Int
+  CreatedAt      DateTime  @db.Timestamptz(6)
+  UpdatedAt      DateTime  @db.Timestamptz(6)
+  IsDeleted      Boolean
+  DeletedAt      DateTime? @db.Timestamptz(6)
+  CreatedBy      String?
+  UpdatedBy      String?
+}
+
+model Conferences {
+  Id                 Int                      @id(map: "PK_Conferences") @default(autoincrement())
+  ConferenceName     String
+  Theme              String
+  Description        String
+  ConferenceDate     DateTime                 @db.Timestamptz(6)
+  ConferenceTime     Unsupported("interval")?
+  Venue              String
+  Organizer          String
+  Speakers           String?
+  Image              String?
+  BrochureUrl        String?
+  RegistrationLink   String?
+  IsRegistrationOpen Boolean
+  Status             Int
+  CreatedAt          DateTime                 @db.Timestamptz(6)
+  UpdatedAt          DateTime                 @db.Timestamptz(6)
+  IsDeleted          Boolean
+  DeletedAt          DateTime?                @db.Timestamptz(6)
+  CreatedBy          String?
+  UpdatedBy          String?
+}
+
+model Events {
+  Id               Int                      @id(map: "PK_Events") @default(autoincrement())
+  EventTitle       String
+  Description      String
+  EventDate        DateTime                 @db.Timestamptz(6)
+  EventTime        Unsupported("interval")?
+  Location         String
+  Organizer        String
+  Image            String?
+  RegistrationLink String?
+  Status           Int
+  CreatedAt        DateTime                 @db.Timestamptz(6)
+  UpdatedAt        DateTime                 @db.Timestamptz(6)
+  IsDeleted        Boolean
+  DeletedAt        DateTime?                @db.Timestamptz(6)
+  CreatedBy        String?
+  UpdatedBy        String?
+  ShortDescription String?
+}
+
+model GalleryAlbums {
+  Id            Int             @id(map: "PK_GalleryAlbums") @default(autoincrement())
+  AlbumName     String
+  Description   String?
+  CoverImage    String?
+  AlbumDate     DateTime        @db.Timestamptz(6)
+  Status        Int
+  CreatedAt     DateTime        @db.Timestamptz(6)
+  UpdatedAt     DateTime        @db.Timestamptz(6)
+  IsDeleted     Boolean
+  DeletedAt     DateTime?       @db.Timestamptz(6)
+  CreatedBy     String?
+  UpdatedBy     String?
+  GalleryImages GalleryImages[]
+}
+
+model GalleryImages {
+  Id            Int           @id(map: "PK_GalleryImages") @default(autoincrement())
+  AlbumId       Int
+  ImageUrl      String
+  Caption       String?
+  SortOrder     Int
+  Status        Int
+  CreatedAt     DateTime      @db.Timestamptz(6)
+  UpdatedAt     DateTime      @db.Timestamptz(6)
+  IsDeleted     Boolean
+  DeletedAt     DateTime?     @db.Timestamptz(6)
+  CreatedBy     String?
+  UpdatedBy     String?
+  GalleryAlbums GalleryAlbums @relation(fields: [AlbumId], references: [Id], onDelete: Cascade, onUpdate: NoAction, map: "FK_GalleryImages_GalleryAlbums_AlbumId")
+
+  @@index([AlbumId], map: "IX_GalleryImages_AlbumId")
+}
+
+model Members {
+  Id                  Int             @id(map: "PK_Members") @default(autoincrement())
+  FullName            String
+  Email               String          @unique(map: "IX_Members_Email")
+  Phone               String?
+  Address             String?
+  MembershipTypeId    Int
+  Status              Int
+  ApplicationDate     DateTime?       @db.Timestamptz(6)
+  ApprovalDate        DateTime?       @db.Timestamptz(6)
+  MembershipStartDate DateTime?       @db.Timestamptz(6)
+  MembershipEndDate   DateTime?       @db.Timestamptz(6)
+  RejectionReason     String?
+  DocumentUrl         String?
+  MemberNumber        String?
+  ReviewedBy          String?
+  CreatedAt           DateTime        @db.Timestamptz(6)
+  UpdatedAt           DateTime        @db.Timestamptz(6)
+  IsDeleted           Boolean
+  DeletedAt           DateTime?       @db.Timestamptz(6)
+  CreatedBy           String?
+  UpdatedBy           String?
+  ApplicationDataJson String?
+  FirstName           String          @default("")
+  LastName            String          @default("")
+  MiddleName          String?
+  PaymentVoucherUrl   String?         @db.VarChar(500)
+  MembershipTypes     MembershipTypes @relation(fields: [MembershipTypeId], references: [Id], onUpdate: NoAction, map: "FK_Members_MembershipTypes_MembershipTypeId")
+
+  @@index([MembershipTypeId], map: "IX_Members_MembershipTypeId")
+}
+
+model MembershipTypes {
+  Id          Int       @id(map: "PK_MembershipTypes") @default(autoincrement())
+  TypeName    String
+  Description String?
+  AnnualFee   Decimal?  @db.Decimal(18, 2)
+  IsActive    Boolean
+  CreatedAt   DateTime  @db.Timestamptz(6)
+  UpdatedAt   DateTime  @db.Timestamptz(6)
+  IsDeleted   Boolean
+  DeletedAt   DateTime? @db.Timestamptz(6)
+  CreatedBy   String?
+  UpdatedBy   String?
+  Members     Members[]
+}
+
+model News {
+  Id               Int       @id(map: "PK_News") @default(autoincrement())
+  Title            String
+  Category         String
+  ShortDescription String
+  FullContent      String
+  FeaturedImage    String?
+  Tags             String?
+  PublishDate      DateTime? @db.Timestamptz(6)
+  Status           Int
+  CreatedAt        DateTime  @db.Timestamptz(6)
+  UpdatedAt        DateTime  @db.Timestamptz(6)
+  IsDeleted        Boolean
+  DeletedAt        DateTime? @db.Timestamptz(6)
+  CreatedBy        String?
+  UpdatedBy        String?
+}
+
+model EFMigrationsHistory {
+  MigrationId    String @id(map: "PK___EFMigrationsHistory") @db.VarChar(150)
+  ProductVersion String @db.VarChar(32)
+
+  @@map("__EFMigrationsHistory")
+}

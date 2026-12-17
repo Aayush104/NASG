@@ -1,0 +1,25 @@
+:root {
+  font-family: 'Geist Variable', Geist, Arial, sans-serif;
+  color: #26282c;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --primary: #4755eb;
+  --navy: #0f3151;
+  --navy-deep: #081a2e;
+  --text: #26282c;
+  --muted: #5e636e;
+  --border: #dee0e3;
+  --soft: #f7f7f8;
+  --gold: #e5aa2e;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, a { font: inherit; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+h1, h2, h3, p, blockquote { margin: 0; }
+#root { min-height: 100vh; }
