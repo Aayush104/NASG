@@ -2,6 +2,8 @@
 
 NASG's public website (`user/`), admin dashboard (`admin/`), and NestJS API (`backend/`) use PostgreSQL for published content and contact enquiries.
 
+[Download the website handover and admin manual](docs/NASG-Website-Handover.pdf).
+
 ## Run locally
 
 Use Node.js 24 LTS and PostgreSQL 14 or newer. Create a local PostgreSQL database for NASG. From the repository root:
