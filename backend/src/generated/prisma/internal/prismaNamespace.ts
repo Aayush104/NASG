@@ -397,6 +397,8 @@ type FieldRefInputType<Model, FieldType> = Model extends never ? never : FieldRe
 
 
 export const ModelName = {
+  WebsitePage: 'WebsitePage',
+  WebsitePageVersion: 'WebsitePageVersion',
   ActivityLogs: 'ActivityLogs',
   Announcements: 'Announcements',
   AspNetRoleClaims: 'AspNetRoleClaims',
@@ -430,10 +432,158 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "activityLogs" | "announcements" | "aspNetRoleClaims" | "aspNetRoles" | "aspNetUserClaims" | "aspNetUserLogins" | "aspNetUserRoles" | "aspNetUserTokens" | "aspNetUsers" | "blogs" | "conferences" | "events" | "galleryAlbums" | "galleryImages" | "members" | "membershipTypes" | "news" | "eFMigrationsHistory"
+    modelProps: "websitePage" | "websitePageVersion" | "activityLogs" | "announcements" | "aspNetRoleClaims" | "aspNetRoles" | "aspNetUserClaims" | "aspNetUserLogins" | "aspNetUserRoles" | "aspNetUserTokens" | "aspNetUsers" | "blogs" | "conferences" | "events" | "galleryAlbums" | "galleryImages" | "members" | "membershipTypes" | "news" | "eFMigrationsHistory"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
+    WebsitePage: {
+      payload: Prisma.$WebsitePagePayload<ExtArgs>
+      fields: Prisma.WebsitePageFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.WebsitePageFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePagePayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.WebsitePageFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePagePayload>
+        }
+        findFirst: {
+          args: Prisma.WebsitePageFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePagePayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.WebsitePageFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePagePayload>
+        }
+        findMany: {
+          args: Prisma.WebsitePageFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePagePayload>[]
+        }
+        create: {
+          args: Prisma.WebsitePageCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePagePayload>
+        }
+        createMany: {
+          args: Prisma.WebsitePageCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.WebsitePageCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePagePayload>[]
+        }
+        delete: {
+          args: Prisma.WebsitePageDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePagePayload>
+        }
+        update: {
+          args: Prisma.WebsitePageUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePagePayload>
+        }
+        deleteMany: {
+          args: Prisma.WebsitePageDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.WebsitePageUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.WebsitePageUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePagePayload>[]
+        }
+        upsert: {
+          args: Prisma.WebsitePageUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePagePayload>
+        }
+        aggregate: {
+          args: Prisma.WebsitePageAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateWebsitePage>
+        }
+        groupBy: {
+          args: Prisma.WebsitePageGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.WebsitePageGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.WebsitePageCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.WebsitePageCountAggregateOutputType> | number
+        }
+      }
+    }
+    WebsitePageVersion: {
+      payload: Prisma.$WebsitePageVersionPayload<ExtArgs>
+      fields: Prisma.WebsitePageVersionFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.WebsitePageVersionFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePageVersionPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.WebsitePageVersionFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePageVersionPayload>
+        }
+        findFirst: {
+          args: Prisma.WebsitePageVersionFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePageVersionPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.WebsitePageVersionFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePageVersionPayload>
+        }
+        findMany: {
+          args: Prisma.WebsitePageVersionFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePageVersionPayload>[]
+        }
+        create: {
+          args: Prisma.WebsitePageVersionCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePageVersionPayload>
+        }
+        createMany: {
+          args: Prisma.WebsitePageVersionCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.WebsitePageVersionCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePageVersionPayload>[]
+        }
+        delete: {
+          args: Prisma.WebsitePageVersionDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePageVersionPayload>
+        }
+        update: {
+          args: Prisma.WebsitePageVersionUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePageVersionPayload>
+        }
+        deleteMany: {
+          args: Prisma.WebsitePageVersionDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.WebsitePageVersionUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.WebsitePageVersionUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePageVersionPayload>[]
+        }
+        upsert: {
+          args: Prisma.WebsitePageVersionUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsitePageVersionPayload>
+        }
+        aggregate: {
+          args: Prisma.WebsitePageVersionAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateWebsitePageVersion>
+        }
+        groupBy: {
+          args: Prisma.WebsitePageVersionGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.WebsitePageVersionGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.WebsitePageVersionCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.WebsitePageVersionCountAggregateOutputType> | number
+        }
+      }
+    }
     ActivityLogs: {
       payload: Prisma.$ActivityLogsPayload<ExtArgs>
       fields: Prisma.ActivityLogsFieldRefs
@@ -1805,6 +1955,29 @@ export const TransactionIsolationLevel = runtime.makeStrictEnum({
 export type TransactionIsolationLevel = (typeof TransactionIsolationLevel)[keyof typeof TransactionIsolationLevel]
 
 
+export const WebsitePageScalarFieldEnum = {
+  Key: 'Key',
+  Draft: 'Draft',
+  Revision: 'Revision',
+  Published: 'Published',
+  PublishedRevision: 'PublishedRevision',
+  UpdatedAt: 'UpdatedAt',
+  PublishedAt: 'PublishedAt'
+} as const
+
+export type WebsitePageScalarFieldEnum = (typeof WebsitePageScalarFieldEnum)[keyof typeof WebsitePageScalarFieldEnum]
+
+
+export const WebsitePageVersionScalarFieldEnum = {
+  PageKey: 'PageKey',
+  Revision: 'Revision',
+  Snapshot: 'Snapshot',
+  CreatedAt: 'CreatedAt'
+} as const
+
+export type WebsitePageVersionScalarFieldEnum = (typeof WebsitePageVersionScalarFieldEnum)[keyof typeof WebsitePageVersionScalarFieldEnum]
+
+
 export const ActivityLogsScalarFieldEnum = {
   Id: 'Id',
   Action: 'Action',
@@ -2120,12 +2293,36 @@ export const SortOrder = {
 export type SortOrder = (typeof SortOrder)[keyof typeof SortOrder]
 
 
+export const JsonNullValueInput = {
+  JsonNull: JsonNull
+} as const
+
+export type JsonNullValueInput = (typeof JsonNullValueInput)[keyof typeof JsonNullValueInput]
+
+
+export const NullableJsonNullValueInput = {
+  DbNull: DbNull,
+  JsonNull: JsonNull
+} as const
+
+export type NullableJsonNullValueInput = (typeof NullableJsonNullValueInput)[keyof typeof NullableJsonNullValueInput]
+
+
 export const QueryMode = {
   default: 'default',
   insensitive: 'insensitive'
 } as const
 
 export type QueryMode = (typeof QueryMode)[keyof typeof QueryMode]
+
+
+export const JsonNullValueFilter = {
+  DbNull: DbNull,
+  JsonNull: JsonNull,
+  AnyNull: AnyNull
+} as const
+
+export type JsonNullValueFilter = (typeof JsonNullValueFilter)[keyof typeof JsonNullValueFilter]
 
 
 export const NullsOrder = {
@@ -2143,20 +2340,6 @@ export type NullsOrder = (typeof NullsOrder)[keyof typeof NullsOrder]
 
 
 /**
- * Reference to a field of type 'Int'
- */
-export type IntFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Int'>
-    
-
-
-/**
- * Reference to a field of type 'Int[]'
- */
-export type ListIntFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Int[]'>
-    
-
-
-/**
  * Reference to a field of type 'String'
  */
 export type StringFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'String'>
@@ -2167,6 +2350,34 @@ export type StringFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 
  * Reference to a field of type 'String[]'
  */
 export type ListStringFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'String[]'>
+    
+
+
+/**
+ * Reference to a field of type 'Json'
+ */
+export type JsonFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Json'>
+    
+
+
+/**
+ * Reference to a field of type 'QueryMode'
+ */
+export type EnumQueryModeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'QueryMode'>
+    
+
+
+/**
+ * Reference to a field of type 'Int'
+ */
+export type IntFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Int'>
+    
+
+
+/**
+ * Reference to a field of type 'Int[]'
+ */
+export type ListIntFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Int[]'>
     
 
 
@@ -2369,6 +2580,8 @@ export interface PrismaClientOptionsWithAdapter extends PrismaClientBaseOptions 
  */
 export type PrismaClientOptions = PrismaClientOptionsWithAccelerateUrl | PrismaClientOptionsWithAdapter
 export type GlobalOmitConfig = {
+  websitePage?: Prisma.WebsitePageOmit
+  websitePageVersion?: Prisma.WebsitePageVersionOmit
   activityLogs?: Prisma.ActivityLogsOmit
   announcements?: Prisma.AnnouncementsOmit
   aspNetRoleClaims?: Prisma.AspNetRoleClaimsOmit

@@ -36,3 +36,9 @@ npm install
 npx vite --port 5174
 ```
 Runs at `http://localhost:5174/`.
+
+## Editing public pages
+
+In the admin sidebar, open **Website Pages** and select a page. Editable sections include existing headings, copy, links, photos and repeatable items such as committee members, notice records and photo albums. Clear an existing field to remove it, hide a section, or use **Additional sections** to insert text and photos. Save a draft, then publish it with an administrator account. Visitors continue to see the previous publication until the new draft is published. Version history can restore an earlier version as a draft.
+
+Apply the Prisma migrations before deploying the CMS API. The public website reads published content from `VITE_API_BASE_URL` (default `/api`). Set it at build time when the API is on a separate origin and allow the public site in the API's `CORS_ORIGINS`. Set the admin's `VITE_PUBLIC_SITE_URL` to enable links to the live public pages. Run frontend builds from a checkout that includes the backend's shared page catalog.

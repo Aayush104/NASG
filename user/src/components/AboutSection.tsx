@@ -1,26 +1,28 @@
-const facts = [
-  ['13+', 'Years serving Nepal', 'Since 2013, registered in Kathmandu'], ['312', 'Members', 'From all 7 provinces'],
-  ['11', 'National conferences', 'Next one in February 2027'], ['7', 'Province chapters', 'One lead in each province'],
-]
+import { useWebsiteContent, WebsiteImage } from '../website-content'
+
 
 export function AboutSection() {
+  const edit = useWebsiteContent("home")
+  const facts = edit.data<string[][]>("about.facts")
+  if (!edit.show("about")) return null
+
   return (
     <section className="about-section" id="about">
       <div className="container about-grid">
         <div className="about-copy">
           <div className="about-heading">
-            <p className="eyebrow">About us</p>
-            <h2>Run by our members, for our profession</h2>
-            <p>NASG is a non-profit group of surgeons who work in stomach and bowel (GI) surgery in Nepal. We started in 2013 and are registered in Kathmandu. We support GI surgeons, give them a place to share what they know, and help improve surgical care through teaching and research.</p>
+            <p className="eyebrow">{edit.text("about.about-us")}</p>
+            <h2>{edit.text("about.run-by-our-members-for-our-profession")}</h2>
+            <p>{edit.text("about.nasg-is-a-non-profit-group-of")}</p>
           </div>
-          <a className="button button-outline about-button" href="#contact">Learn more about us</a>
+          <a className="button button-outline about-button" href={edit.link("about.href-contact")}>{edit.text("about.learn-more-about-us")}</a>
           <div className="facts-grid">
             {facts.map(([value, label, note]) => <div className="fact" key={label}><strong>{value}</strong><span>{label}</span><small>{note}</small></div>)}
           </div>
         </div>
         <div className="about-media">
-          <img className="about-main-photo" src="/assets/intro-main.png" alt="Members at a technical session" />
-          <div className="about-photo-pair"><img src="/assets/intro-panel.png" alt="Panel discussion" /><img src="/assets/intro-workshop.png" alt="Professional development workshop" /></div>
+          <WebsiteImage className="about-main-photo" src={edit.image("about.src-assets-intro-main-png")} alt={edit.text("about.alt-members-at-a-technical-session")} />
+          <div className="about-photo-pair"><WebsiteImage src={edit.image("about.src-assets-intro-panel-png")} alt={edit.text("about.alt-panel-discussion")} /><WebsiteImage src={edit.image("about.src-assets-intro-workshop-png")} alt={edit.text("about.alt-professional-development-workshop")} /></div>
         </div>
       </div>
     </section>

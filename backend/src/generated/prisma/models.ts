@@ -8,6 +8,8 @@
  *
  * 🟢 You can import this file directly.
  */
+export type * from './models/WebsitePage.js'
+export type * from './models/WebsitePageVersion.js'
 export type * from './models/ActivityLogs.js'
 export type * from './models/Announcements.js'
 export type * from './models/AspNetRoleClaims.js'

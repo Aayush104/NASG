@@ -10,6 +10,7 @@ import { NoticesSection } from './components/NoticesSection'
 import { GallerySection } from './components/GallerySection'
 import { ContactSection } from './components/ContactSection'
 import { Footer } from './components/Footer'
+import { AdditionalWebsiteSections, WebsiteContentProvider } from './website-content'
 import { AboutPage, CommitteePage, ConferencePage, ContactPage, GalleryPage, MembersPage, NoticeDetailPage, NoticesPage, PresidentMessagePage } from './pages'
 
 function HomePage() {
@@ -25,6 +26,7 @@ function HomePage() {
         <NoticesSection />
         <GallerySection />
         <ContactSection />
+        <AdditionalWebsiteSections />
       </main>
       <Footer />
     </div>
@@ -33,22 +35,20 @@ function HomePage() {
 
 function App() {
   const path = window.location.pathname.replace(/\/$/, '') || '/'
-  const pages: Record<string, React.ComponentType> = {
-    '/about': AboutPage,
-    '/committee': CommitteePage,
-    '/members': MembersPage,
-    '/conference': ConferencePage,
-    '/notices': NoticesPage,
-    '/gallery': GalleryPage,
-    '/contact': ContactPage,
-    '/president-message': PresidentMessagePage,
+  const pages: Record<string, { key: string; Page: React.ComponentType }> = {
+    '/about': { key: 'about', Page: AboutPage },
+    '/committee': { key: 'committee', Page: CommitteePage },
+    '/members': { key: 'members', Page: MembersPage },
+    '/conference': { key: 'conference', Page: ConferencePage },
+    '/notices': { key: 'notices', Page: NoticesPage },
+    '/gallery': { key: 'gallery', Page: GalleryPage },
+    '/contact': { key: 'contact', Page: ContactPage },
+    '/president-message': { key: 'leadership', Page: PresidentMessagePage },
   }
-  // Dynamic notice detail routing: any /notices/... path
-  if (path.startsWith('/notices/') && path !== '/notices') {
-    return <NoticeDetailPage />
-  }
-  const RoutedPage = pages[path]
-  return RoutedPage ? <RoutedPage /> : <HomePage />
+  const route = path.startsWith('/notices/')
+    ? { key: 'notice-detail', Page: NoticeDetailPage }
+    : pages[path] ?? { key: 'home', Page: HomePage }
+  return <WebsiteContentProvider page={route.key}><route.Page /></WebsiteContentProvider>
 }
 
 export default App

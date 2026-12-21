@@ -7,6 +7,27 @@ datasource db {
   provider = "postgresql"
 }
 
+model WebsitePage {
+  Key               String      @id @db.VarChar(40)
+  Draft             Json
+  Revision          Int
+  Published         Json?
+  PublishedRevision Int?
+  UpdatedAt         DateTime    @default(now()) @db.Timestamptz(6)
+  PublishedAt       DateTime?   @db.Timestamptz(6)
+  Versions          WebsitePageVersion[]
+}
+
+model WebsitePageVersion {
+  PageKey    String      @db.VarChar(40)
+  Revision   Int
+  Snapshot   Json
+  CreatedAt  DateTime    @default(now()) @db.Timestamptz(6)
+  Page       WebsitePage @relation(fields: [PageKey], references: [Key], onDelete: Cascade)
+
+  @@id([PageKey, Revision])
+}
+
 model ActivityLogs {
   Id          Int       @id(map: "PK_ActivityLogs") @default(autoincrement())
   Action      String

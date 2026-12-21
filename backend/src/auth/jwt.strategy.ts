@@ -9,7 +9,6 @@ interface JwtPayload {
   sub: string;
   email?: string;
   unique_name?: string;
-  role?: string;
   fullName?: string;
 }
 
@@ -28,14 +27,17 @@ export class JwtStrategy extends PassportStrategy(Strategy) {
   async validate(payload: JwtPayload): Promise<RequestUser> {
     const user = await this.prisma.aspNetUsers.findFirst({
       where: { Id: payload.sub, IsActive: true },
-      select: { Id: true, UserName: true, Email: true, FullName: true },
+      select: {
+        Id: true, UserName: true, Email: true, FullName: true,
+        AspNetUserRoles: { select: { AspNetRoles: { select: { Name: true } } } },
+      },
     });
     if (!user) throw new UnauthorizedException('Your account is inactive or no longer exists.');
     return {
       sub: user.Id,
       username: user.UserName ?? payload.unique_name ?? '',
       email: user.Email ?? payload.email ?? '',
-      role: payload.role ?? 'Staff',
+      role: user.AspNetUserRoles[0]?.AspNetRoles.Name ?? 'Staff',
       fullName: user.FullName,
     };
   }

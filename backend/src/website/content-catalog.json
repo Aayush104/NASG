@@ -1,0 +1,3184 @@
+{
+  "home": {
+    "label": "Home",
+    "path": "/",
+    "groups": {
+      "about": {
+        "label": "About NASG",
+        "fields": {
+          "facts": {
+            "label": "Association facts",
+            "type": "collection",
+            "value": [
+              [
+                "13+",
+                "Years serving Nepal",
+                "Since 2013, registered in Kathmandu"
+              ],
+              [
+                "312",
+                "Members",
+                "From all 7 provinces"
+              ],
+              [
+                "11",
+                "National conferences",
+                "Next one in February 2027"
+              ],
+              [
+                "7",
+                "Province chapters",
+                "One lead in each province"
+              ]
+            ],
+            "columns": [
+              "Value",
+              "Label",
+              "Description"
+            ]
+          },
+          "about-us": {
+            "label": "Text",
+            "type": "text",
+            "value": "About us"
+          },
+          "run-by-our-members-for-our-profession": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Run by our members, for our profession"
+          },
+          "nasg-is-a-non-profit-group-of": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "NASG is a non-profit group of surgeons who work in stomach and bowel (GI) surgery in Nepal. We started in 2013 and are registered in Kathmandu. We support GI surgeons, give them a place to share what they know, and help improve surgical care through teaching and research."
+          },
+          "href-contact": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "#contact"
+          },
+          "learn-more-about-us": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Learn more about us"
+          },
+          "src-assets-intro-main-png": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/assets/intro-main.png"
+          },
+          "alt-members-at-a-technical-session": {
+            "label": "Image description",
+            "type": "text",
+            "value": "Members at a technical session"
+          },
+          "src-assets-intro-panel-png": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/assets/intro-panel.png"
+          },
+          "alt-panel-discussion": {
+            "label": "Image description",
+            "type": "text",
+            "value": "Panel discussion"
+          },
+          "src-assets-intro-workshop-png": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/assets/intro-workshop.png"
+          },
+          "alt-professional-development-workshop": {
+            "label": "Image description",
+            "type": "text",
+            "value": "Professional development workshop"
+          }
+        }
+      },
+      "conference": {
+        "label": "Conference",
+        "fields": {
+          "past-events": {
+            "label": "Past events",
+            "type": "collection",
+            "value": [
+              [
+                "2026",
+                "4th International Conference"
+              ],
+              [
+                "2020",
+                "3rd International Conference"
+              ],
+              [
+                "2017",
+                "1st International Conference"
+              ]
+            ],
+            "columns": [
+              "Year",
+              "Conference title"
+            ]
+          },
+          "src-assets-conference-png": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/assets/conference.png"
+          },
+          "alt-11th-national-conference-kathmandu": {
+            "label": "Image description",
+            "type": "text",
+            "value": "11th National Conference, Kathmandu"
+          },
+          "next-conference": {
+            "label": "Text",
+            "type": "text",
+            "value": "Next conference"
+          },
+          "12th-national-conference": {
+            "label": "Heading",
+            "type": "text",
+            "value": "12th National Conference"
+          },
+          "two-days-of-talks-hands-on-training": {
+            "label": "Text",
+            "type": "text",
+            "value": "Two days of talks, hands-on training and meeting other surgeons from across Nepal."
+          },
+          "dates": {
+            "label": "Text",
+            "type": "text",
+            "value": "Dates"
+          },
+          "19-20-february-2027": {
+            "label": "Text",
+            "type": "text",
+            "value": "19–20 February 2027"
+          },
+          "text": {
+            "label": "Text",
+            "type": "text",
+            "value": "७-८ फाल्गुण २०८३"
+          },
+          "place": {
+            "label": "Text",
+            "type": "text",
+            "value": "Place"
+          },
+          "pokhara-gandaki-province": {
+            "label": "Text",
+            "type": "text",
+            "value": "Pokhara, Gandaki Province"
+          },
+          "last-date-for-abstracts": {
+            "label": "Text",
+            "type": "text",
+            "value": "Last date for abstracts"
+          },
+          "30-november-2026": {
+            "label": "Text",
+            "type": "text",
+            "value": "30 November 2026"
+          },
+          "text-2": {
+            "label": "Text",
+            "type": "text",
+            "value": "१४ मंसिर २०८३"
+          },
+          "href-contact": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "#contact"
+          },
+          "register-your-interest": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Register your interest"
+          },
+          "href-conference": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "#conference"
+          },
+          "conference-details": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Conference details"
+          },
+          "past-events-2": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Past events"
+          },
+          "look-back-at-our-earlier-conferences": {
+            "label": "Text",
+            "type": "text",
+            "value": "Look back at our earlier conferences."
+          },
+          "href-conference-2": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "#conference"
+          },
+          "see-all-past-events": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "See all past events"
+          },
+          "href-conference-3": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "#conference"
+          },
+          "view-highlights": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "View highlights"
+          }
+        }
+      },
+      "contact": {
+        "label": "Contact",
+        "fields": {
+          "actions": {
+            "label": "Contact cards",
+            "type": "collection",
+            "value": [
+              [
+                "Contact our office",
+                "Write to us about membership, notices or working together."
+              ],
+              [
+                "Become a member",
+                "See membership types, fees and how to apply."
+              ],
+              [
+                "Register for the 12th National Conference",
+                "Register your interest for 19–20 February 2027 in Pokhara."
+              ]
+            ],
+            "columns": [
+              "Heading",
+              "Description"
+            ]
+          },
+          "contact-us": {
+            "label": "Text",
+            "type": "text",
+            "value": "Contact us"
+          },
+          "have-a-question": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Have a question?"
+          },
+          "we-reply-within-2-working-days-our": {
+            "label": "Text",
+            "type": "text",
+            "value": "We reply within 2 working days. Our office is open Sunday to Friday, 10:00–17:00."
+          },
+          "href-mailto-info-nasg-org-np": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "mailto:info@nasg.org.np"
+          },
+          "info-nasg-org-np": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "info@nasg.org.np"
+          },
+          "href-mailto-info-nasg-org-np-2": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "mailto:info@nasg.org.np"
+          }
+        }
+      },
+      "gallery": {
+        "label": "Gallery",
+        "fields": {
+          "photos": {
+            "label": "Gallery photos",
+            "type": "collection",
+            "value": [
+              [
+                "/assets/gallery-networking.png",
+                "Members networking session, Kathmandu"
+              ],
+              [
+                "/assets/gallery-research.png",
+                "Research writing workshop, Biratnagar"
+              ],
+              [
+                "/assets/gallery-gandaki.png",
+                "Gandaki chapter meeting, Pokhara"
+              ],
+              [
+                "/assets/gallery-poster.png",
+                "Poster session"
+              ],
+              [
+                "/assets/gallery-award.png",
+                "Award ceremony, 11th National Conference"
+              ],
+              [
+                "/assets/gallery-panel.png",
+                "Panel discussion, 10th National Conference"
+              ]
+            ],
+            "columns": [
+              "Photo",
+              "Image description"
+            ]
+          },
+          "gallery": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Gallery"
+          },
+          "photos-from-our-conferences-workshops-and-meetings": {
+            "label": "Text",
+            "type": "text",
+            "value": "Photos from our conferences, workshops and meetings."
+          },
+          "href-gallery": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "#gallery"
+          },
+          "see-all-photos": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "See all photos"
+          }
+        }
+      },
+      "hero": {
+        "label": "Hero",
+        "fields": {
+          "nepalese-association-of-surgical-gastroenterology": {
+            "label": "Text",
+            "type": "text",
+            "value": "Nepalese Association of Surgical Gastroenterology"
+          },
+          "together-for-better-gi-surgery-in-nepal": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Together for better GI surgery in Nepal"
+          },
+          "nasg-is-the-national-association-of-surgical": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "NASG is the national association of surgical gastroenterologists in Nepal. We bring surgeons, researchers and teachers together to share knowledge, train and improve patient care."
+          },
+          "href-members-apply": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "/members#apply"
+          },
+          "become-a-member": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Become a member"
+          },
+          "href-conference": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "/conference"
+          },
+          "register-for-the-conference": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Register for the conference"
+          },
+          "src-assets-hero-conference-png": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/assets/hero-conference.png"
+          },
+          "alt-clinicians-attending-a-national-conference": {
+            "label": "Image description",
+            "type": "text",
+            "value": "Clinicians attending a national conference"
+          }
+        }
+      },
+      "notices": {
+        "label": "Notices",
+        "fields": {
+          "notices": {
+            "label": "Notice cards",
+            "type": "collection",
+            "value": [
+              {
+                "date": "04 Sep 2026",
+                "status": "Open",
+                "title": "Early registration for the conference is now open",
+                "body": "Delegates, trainees and invited guests can now register.",
+                "open": true
+              },
+              {
+                "date": "27 Aug 2026",
+                "status": "Open",
+                "title": "Regional training programme (CME)",
+                "body": "A short learning programme for doctors working across the provinces.",
+                "open": true
+              },
+              {
+                "date": "12 Aug 2026",
+                "status": "Closed",
+                "title": "New guide on safe surgical practice",
+                "body": "The new practice note shares updated advice on patient safety.",
+                "open": false
+              }
+            ]
+          },
+          "latest-notices": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Latest notices"
+          },
+          "news-and-updates-from-the-nasg-office": {
+            "label": "Text",
+            "type": "text",
+            "value": "News and updates from the NASG office."
+          },
+          "href-notices": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "#notices"
+          },
+          "see-all-notices": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "See all notices"
+          },
+          "important": {
+            "label": "Text",
+            "type": "text",
+            "value": "Important"
+          },
+          "14-september-2026": {
+            "label": "Text",
+            "type": "text",
+            "value": "14 September 2026"
+          },
+          "last-date": {
+            "label": "Text",
+            "type": "text",
+            "value": "Last date"
+          },
+          "30-november-2026": {
+            "label": "Text",
+            "type": "text",
+            "value": "30 November 2026"
+          },
+          "call-for-abstracts-12th-national-conference": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Call for abstracts: 12th National Conference"
+          },
+          "members-can-send-their-research-audits-and": {
+            "label": "Text",
+            "type": "text",
+            "value": "Members can send their research, audits and case reports to present at the conference."
+          },
+          "last-date-30-nov-2026": {
+            "label": "Text",
+            "type": "text",
+            "value": "Last date: 30 Nov 2026"
+          },
+          "href-notices-2": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "#notices"
+          },
+          "read-the-notice": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Read the notice"
+          }
+        }
+      },
+      "president": {
+        "label": "President’s message",
+        "fields": {
+          "src-assets-president-png": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/assets/president.png"
+          },
+          "alt-prof-dr-sanjaya-paudyal": {
+            "label": "Image description",
+            "type": "text",
+            "value": "Prof. Dr. Sanjaya Paudyal"
+          },
+          "message-from-the-president": {
+            "label": "Text",
+            "type": "text",
+            "value": "Message from the President"
+          },
+          "it-is-my-great-honor-and-privilege": {
+            "label": "Quote",
+            "type": "multiline",
+            "value": "It is my great honor and privilege to serve as the fifth President of the Nepalese Association of Surgical Gastroenterology (NASG) for the tenure of 2026-2028. NASG is our common platform—let us work together, learn together, and grow together for the advancement of our profession and the benefit of our patients."
+          },
+          "prof-dr-sanjaya-paudyal": {
+            "label": "Text",
+            "type": "text",
+            "value": "Prof. Dr. Sanjaya Paudyal"
+          },
+          "president-nasg-2026-2028": {
+            "label": "Text",
+            "type": "text",
+            "value": "President, NASG (2026–2028)"
+          },
+          "presidential-general-secretary-messages": {
+            "label": "Text",
+            "type": "text",
+            "value": "Presidential & General Secretary Messages"
+          },
+          "tenure-2026-2028": {
+            "label": "Text",
+            "type": "text",
+            "value": "Tenure 2026–2028"
+          },
+          "nasg": {
+            "label": "Text",
+            "type": "text",
+            "value": "NASG"
+          },
+          "href-president-message": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "/president-message"
+          },
+          "read-the-full-message": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Read the full message"
+          }
+        }
+      },
+      "secretary": {
+        "label": "General secretary’s message",
+        "fields": {
+          "src-figma-committee-04-png": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/figma/committee-04.png"
+          },
+          "alt-prof-dr-tanka-prasad-bohara": {
+            "label": "Image description",
+            "type": "text",
+            "value": "Prof. Dr. Tanka Prasad Bohara"
+          },
+          "message-from-the-general-secretary": {
+            "label": "Text",
+            "type": "text",
+            "value": "Message from the General Secretary"
+          },
+          "it-is-both-an-honour-and-a": {
+            "label": "Quote",
+            "type": "multiline",
+            "value": "It is both an honour and a privilege to serve the Nepalese Association of Surgical Gastroenterology (NASG) as its General Secretary. Together, let us continue to learn, collaborate, and advance GI and HPB surgery in Nepal."
+          },
+          "prof-dr-tanka-prasad-bohara": {
+            "label": "Text",
+            "type": "text",
+            "value": "Prof. Dr. Tanka Prasad Bohara"
+          },
+          "general-secretary-nasg": {
+            "label": "Text",
+            "type": "text",
+            "value": "General Secretary, NASG"
+          },
+          "a-message-from-the-general-secretary": {
+            "label": "Text",
+            "type": "text",
+            "value": "A Message from the General Secretary"
+          },
+          "tenure-2026-2028": {
+            "label": "Text",
+            "type": "text",
+            "value": "Tenure 2026–2028"
+          },
+          "nasg": {
+            "label": "Text",
+            "type": "text",
+            "value": "NASG"
+          },
+          "href-president-message-secretary": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "/president-message#secretary"
+          },
+          "read-the-full-message": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Read the full message"
+          }
+        }
+      }
+    }
+  },
+  "about": {
+    "label": "About us",
+    "path": "/about",
+    "groups": {
+      "association": {
+        "label": "About the association",
+        "fields": {
+          "who-we-are": {
+            "label": "Text",
+            "type": "text",
+            "value": "WHO WE ARE"
+          },
+          "a-professional-home-for-gi-surgeons-in": {
+            "label": "Heading",
+            "type": "text",
+            "value": "A Professional Home for GI Surgeons in Nepal"
+          },
+          "the-nepalese-association-of-surgical-gastroenterology-nasg": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "The Nepalese Association of Surgical Gastroenterology (NASG) is an official, professional and non-profitable organization of surgeons involved in gastrointestinal surgery in Nepal. It was established in April 2013 as a Non-Governmental Organisation."
+          },
+          "src-figma-about-surgery-png": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/figma/about-surgery.png"
+          },
+          "alt-surgical-team-at-work": {
+            "label": "Image description",
+            "type": "text",
+            "value": "Surgical team at work"
+          }
+        }
+      },
+      "purpose": {
+        "label": "Purpose",
+        "fields": {
+          "values": {
+            "label": "NASG values",
+            "type": "collection",
+            "value": [
+              [
+                "◇",
+                "Advocacy & Rights",
+                "NASG is committed to protect the rights of gastro-intestinal surgeons practicing in Nepal and to create an ambience for professional exchange."
+              ],
+              [
+                "♙",
+                "Professional Excellence",
+                "NASG is committed to the professional and academic development of gastrointestinal surgeons."
+              ],
+              [
+                "▣",
+                "Education & Research",
+                "NASG promotes educational and research activity in surgical gastroenterology in Nepal."
+              ]
+            ],
+            "columns": [
+              "Symbol",
+              "Title",
+              "Description"
+            ]
+          },
+          "our-purpose": {
+            "label": "Text",
+            "type": "text",
+            "value": "OUR PURPOSE"
+          },
+          "what-nasg-stands-for": {
+            "label": "Heading",
+            "type": "text",
+            "value": "What NASG Stands For"
+          },
+          "nasg-was-founded-with-a-clear-mandate": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "NASG was founded with a clear mandate: to elevate the standard of gastrointestinal surgery across Nepal through a community of dedicated professionals."
+          }
+        }
+      },
+      "history": {
+        "label": "Establishment",
+        "fields": {
+          "2013": {
+            "label": "Text",
+            "type": "text",
+            "value": "2013"
+          },
+          "src-figma-about-building-png": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/figma/about-building.png"
+          },
+          "alt-kathmandu-district-administration-office": {
+            "label": "Image description",
+            "type": "text",
+            "value": "Kathmandu District Administration Office"
+          },
+          "establishment": {
+            "label": "Text",
+            "type": "text",
+            "value": "ESTABLISHMENT"
+          },
+          "founded-in-april-2013": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Founded in April 2013"
+          },
+          "nasg-was-established-in-april-2013-as": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "NASG was established in April 2013 as a Non-Governmental Organisation and is officially registered at the Kathmandu District Administration Office. Since its founding, NASG has grown into the premier professional body for GI surgeons in Nepal."
+          },
+          "the-association-serves-as-a-unified-voice": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "The association serves as a unified voice for the surgical gastroenterology community, providing structured pathways for continuing professional development, peer collaboration, and knowledge exchange at a national level."
+          },
+          "year-founded": {
+            "label": "Text",
+            "type": "text",
+            "value": "Year Founded"
+          },
+          "ngo": {
+            "label": "Text",
+            "type": "text",
+            "value": "NGO"
+          },
+          "official-registration": {
+            "label": "Text",
+            "type": "text",
+            "value": "Official Registration"
+          },
+          "nepal": {
+            "label": "Text",
+            "type": "text",
+            "value": "Nepal"
+          },
+          "national-reach": {
+            "label": "Text",
+            "type": "text",
+            "value": "National Reach"
+          }
+        }
+      },
+      "contact": {
+        "label": "Contact invitation",
+        "fields": {
+          "get-in-touch": {
+            "label": "Text",
+            "type": "text",
+            "value": "GET IN TOUCH"
+          },
+          "have-questions-or-want-to-join-nasg": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Have Questions or Want to Join NASG?"
+          },
+          "reach-out-to-the-nasg-secretariat-for": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "Reach out to the NASG secretariat for enquiries about membership, conferences, education programmes, and general association matters."
+          },
+          "email": {
+            "label": "Text",
+            "type": "text",
+            "value": "EMAIL"
+          },
+          "info-nasg-org-np": {
+            "label": "Text",
+            "type": "text",
+            "value": "info@nasg.org.np"
+          },
+          "phone": {
+            "label": "Text",
+            "type": "text",
+            "value": "PHONE"
+          },
+          "977-1-000-0000": {
+            "label": "Text",
+            "type": "text",
+            "value": "+977 1 [000 0000]"
+          },
+          "office": {
+            "label": "Text",
+            "type": "text",
+            "value": "OFFICE"
+          },
+          "apollo-info-center-kathmandu": {
+            "label": "Text",
+            "type": "text",
+            "value": "Apollo Info Center, Kathmandu"
+          },
+          "href-contact": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "/contact"
+          },
+          "contact-the-secretariat": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Contact the Secretariat"
+          }
+        }
+      },
+      "goals": {
+        "label": "Strategic goals",
+        "fields": {
+          "goals": {
+            "label": "Strategic goals",
+            "type": "collection",
+            "value": [
+              [
+                "01",
+                "Rights Protection",
+                "Safeguarding the professional rights of GI surgeons across all regions of Nepal."
+              ],
+              [
+                "02",
+                "Knowledge Sharing",
+                "Creating a national platform for experience exchange and peer collaboration among surgeons."
+              ],
+              [
+                "03",
+                "Quality Surgical Services",
+                "Elevating standards to deliver scientific, evidence-based, and state-of-the-art GI surgical care."
+              ],
+              [
+                "04",
+                "Research & Education",
+                "Promoting academic activity in surgical gastroenterology to advance the field nationally."
+              ]
+            ],
+            "columns": [
+              "Number",
+              "Title",
+              "Description"
+            ]
+          },
+          "strategic-goals": {
+            "label": "Text",
+            "type": "text",
+            "value": "STRATEGIC GOALS"
+          },
+          "our-commitments-to-nepals-surgical-community": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Our Commitments to Nepal's Surgical Community"
+          }
+        }
+      },
+      "hero": {
+        "label": "Page introduction",
+        "fields": {
+          "eyebrow-about-us": {
+            "label": "Introduction label",
+            "type": "text",
+            "value": "ABOUT US"
+          },
+          "title-about-nasg": {
+            "label": "Title",
+            "type": "text",
+            "value": "About NASG"
+          },
+          "description-nepalese-association-of-surgical-gastroenterology-advancing-gastrointestinal": {
+            "label": "Introduction text",
+            "type": "multiline",
+            "value": "Nepalese Association of Surgical Gastroenterology - advancing gastrointestinal surgery in Nepal through education, advocacy, and professional excellence."
+          }
+        }
+      }
+    }
+  },
+  "committee": {
+    "label": "Committee",
+    "path": "/committee",
+    "groups": {
+      "current": {
+        "label": "Current committee",
+        "fields": {
+          "officers": {
+            "label": "Officers",
+            "type": "collection",
+            "value": [
+              {
+                "name": "Prof. Dr. Sanjaya Paudyal",
+                "role": "President",
+                "photo": "/figma/committee-01.png",
+                "description": "Prof. Dr. Sanjaya Paudyal"
+              },
+              {
+                "name": "Prof. (Dr) Mukund Raj Joshi",
+                "role": "Immediate Past President",
+                "photo": "/figma/committee-02.png",
+                "description": "Prof. (Dr) Mukund Raj Joshi"
+              },
+              {
+                "name": "Prof. (Dr) Devendra Poudel",
+                "role": "Vice President",
+                "photo": "/figma/committee-03.png",
+                "description": "Prof. (Dr) Devendra Poudel"
+              },
+              {
+                "name": "Prof. Dr. Tanka Prasad Bohara",
+                "role": "General Secretary",
+                "photo": "/figma/committee-04.png",
+                "description": "Prof. Dr. Tanka Prasad Bohara"
+              },
+              {
+                "name": "Prof. (Dr) Shailesh Pradhan",
+                "role": "Treasurer",
+                "photo": "/figma/committee-05.png",
+                "description": "Prof. (Dr) Shailesh Pradhan"
+              },
+              {
+                "name": "Dr Roshan Karki Deo",
+                "role": "Joint Secretary",
+                "photo": "/figma/committee-06.png",
+                "description": "Dr Roshan Karki Deo"
+              },
+              {
+                "name": "Dr Tulika Neupane Timilsina",
+                "role": "Joint Treasurer",
+                "photo": "/figma/committee-07.png",
+                "description": "Dr Tulika Neupane Timilsina"
+              },
+              {
+                "name": "Dr Tilak Prasad Suwal",
+                "role": "Executive Member",
+                "photo": "/figma/committee-08.png",
+                "description": "Dr Tilak Prasad Suwal"
+              }
+            ]
+          },
+          "members": {
+            "label": "Committee members",
+            "type": "collection",
+            "value": [
+              {
+                "name": "Dr Manoj Shakya",
+                "role": "Member",
+                "photo": "/figma/committee-09.png",
+                "description": "Dr Manoj Shakya"
+              },
+              {
+                "name": "Dr Janendra Choudhary",
+                "role": "Member",
+                "photo": "/figma/committee-10.png",
+                "description": "Dr Janendra Choudhary"
+              },
+              {
+                "name": "Dr Bhishma Shrestha",
+                "role": "Member",
+                "photo": "/figma/committee-11.png",
+                "description": "Dr Bhishma Shrestha"
+              },
+              {
+                "name": "Dr Sapana Khatri",
+                "role": "Member",
+                "photo": "/figma/committee-12.png",
+                "description": "Dr Sapana Khatri"
+              }
+            ]
+          },
+          "current-executive-committee": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Current Executive Committee"
+          },
+          "the-elected-leadership-guiding-nasgs-professional-academic": {
+            "label": "Text",
+            "type": "text",
+            "value": "The elected leadership guiding NASG’s professional, academic and institutional work."
+          },
+          "officers-2": {
+            "label": "Text",
+            "type": "text",
+            "value": "OFFICERS"
+          },
+          "members-2": {
+            "label": "Text",
+            "type": "text",
+            "value": "MEMBERS"
+          }
+        }
+      },
+      "advisory": {
+        "label": "Advisory board",
+        "fields": {
+          "advisors": {
+            "label": "Advisory board members",
+            "type": "collection",
+            "value": [
+              "Prof. Mahesh Khakurel",
+              "Prof. C.L. Bhattachan",
+              "Prof. Krishna Prasad Singh",
+              "Prof. Manohar Lal Shrestha",
+              "Prof. Subodh Adhikari",
+              "Prof. Sunil Kumar Sharma",
+              "Prof. Shailesh Adhikary"
+            ]
+          },
+          "advisory-board": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Advisory Board"
+          },
+          "senior-advisors-supporting-the-associations-long-term": {
+            "label": "Text",
+            "type": "text",
+            "value": "Senior advisors supporting the association’s long-term direction and institutional continuity."
+          }
+        }
+      },
+      "hero": {
+        "label": "Page introduction",
+        "fields": {
+          "eyebrow-committee": {
+            "label": "Introduction label",
+            "type": "text",
+            "value": "COMMITTEE"
+          },
+          "title-executive-committee": {
+            "label": "Title",
+            "type": "text",
+            "value": "Executive Committee"
+          },
+          "description-meet-the-current-executive-committee-of-the": {
+            "label": "Introduction text",
+            "type": "text",
+            "value": "Meet the current executive committee of the Nepalese Association of Surgical Gastroenterology."
+          }
+        }
+      },
+      "past": {
+        "label": "Past executive committees",
+        "fields": {
+          "past-committees": {
+            "label": "Past committee terms",
+            "type": "collection",
+            "value": [
+              {
+                "year": "2021–2023",
+                "officers": [
+                  {
+                    "phone": "",
+                    "role": "President",
+                    "name": "Prof. (Dr) Mukund Raj Joshi"
+                  },
+                  {
+                    "phone": "",
+                    "role": "Immediate Past President",
+                    "name": "Prof. (Dr) Paleshwar Joshi Lakhey"
+                  },
+                  {
+                    "phone": "",
+                    "role": "Vice President",
+                    "name": "Prof. (Dr) Rabin Koirala"
+                  },
+                  {
+                    "phone": "",
+                    "role": "General Secretary",
+                    "name": "Dr Narendra Pandit"
+                  },
+                  {
+                    "phone": "",
+                    "role": "Treasurer",
+                    "name": "Prof. (Dr) Sanjaya Poudyal"
+                  },
+                  {
+                    "phone": "",
+                    "role": "Joint Secretary",
+                    "name": "Dr Sudip Khaniya"
+                  },
+                  {
+                    "phone": "",
+                    "role": "Joint Treasurer",
+                    "name": "Dr Tanka Prasad Bohara"
+                  }
+                ],
+                "members": [
+                  "Dr Nabin Pokharel",
+                  "Dr Sumita Pradhan",
+                  "Dr Romeo Kansakar",
+                  "Dr Narayan Belbase"
+                ]
+              },
+              {
+                "year": "2018–2021",
+                "officers": [
+                  {
+                    "phone": "9851055359",
+                    "role": "President",
+                    "name": "Dr. Paleswan Joshi Lakhey"
+                  },
+                  {
+                    "phone": "9851082442",
+                    "role": "Immediate Past President",
+                    "name": "Dr. Sunil Shrestha"
+                  },
+                  {
+                    "phone": "9841270203",
+                    "role": "Vice President",
+                    "name": "Dr. Ramesh Singh Bhandari"
+                  },
+                  {
+                    "phone": "9841270203",
+                    "role": "General Secretary",
+                    "name": "Dr. Ramesh Singh Bhandari"
+                  },
+                  {
+                    "phone": "9842173106",
+                    "role": "Treasurer",
+                    "name": "Dr. Vikal Chandra Shakya"
+                  },
+                  {
+                    "phone": "",
+                    "role": "Joint Secretary",
+                    "name": "Dr. Abhishek Bhattarai"
+                  },
+                  {
+                    "phone": "",
+                    "role": "Joint Treasurer",
+                    "name": "Dr. Prakash Poudel"
+                  }
+                ],
+                "members": [
+                  "Dr. Mukund Raj Joshi",
+                  "Dr. Prabin Bikram Thapa",
+                  "Dr. Sushil Rawal",
+                  "Dr. Sanjaya Poudel",
+                  "Dr. Rakesh Gupta"
+                ]
+              },
+              {
+                "year": "2013–2017",
+                "officers": [
+                  {
+                    "phone": "",
+                    "role": "President",
+                    "name": "Dr Sunil Shrestha"
+                  },
+                  {
+                    "phone": "",
+                    "role": "Vice President",
+                    "name": "Dr Paleswan Joshi Lakhey"
+                  },
+                  {
+                    "phone": "",
+                    "role": "General Secretary",
+                    "name": "Dr Ramesh Singh Bhandari"
+                  },
+                  {
+                    "phone": "",
+                    "role": "Treasurer",
+                    "name": "Dr Vikal Chandra Shakya"
+                  },
+                  {
+                    "phone": "",
+                    "role": "Joint Secretary",
+                    "name": "Dr Tanka Prasad Bohara"
+                  },
+                  {
+                    "phone": "",
+                    "role": "Joint Treasurer",
+                    "name": "Dr Sanjay Poudyal"
+                  }
+                ],
+                "members": [
+                  "Dr Sushil Rawal",
+                  "Dr Prabin Bikram Thapa",
+                  "Dr Mukund Raj Joshi",
+                  "Dr Rabin Koirala",
+                  "Dr Sudip Khaniya"
+                ]
+              }
+            ]
+          },
+          "past-executive-committees": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Past Executive Committees"
+          },
+          "explore-earlier-leadership-teams-and-the-members": {
+            "label": "Text",
+            "type": "text",
+            "value": "Explore earlier leadership teams and the members who served with them."
+          },
+          "aria-label-past-executive-committee-years": {
+            "label": "Accessible label",
+            "type": "text",
+            "value": "Past executive committee years"
+          },
+          "executive-committee": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Executive Committee"
+          },
+          "members": {
+            "label": "Text",
+            "type": "text",
+            "value": "MEMBERS"
+          }
+        }
+      }
+    }
+  },
+  "members": {
+    "label": "Members",
+    "path": "/members",
+    "groups": {
+      "directory": {
+        "label": "Member directory",
+        "fields": {
+          "people": {
+            "label": "Directory members",
+            "type": "collection",
+            "value": [
+              {
+                "name": "Dr Manoj Shakya",
+                "role": "Member",
+                "photo": "/figma/committee-09.png",
+                "description": "Dr Manoj Shakya"
+              },
+              {
+                "name": "Dr Janendra Choudhary",
+                "role": "Member",
+                "photo": "/figma/committee-10.png",
+                "description": "Dr Janendra Choudhary"
+              },
+              {
+                "name": "Dr Bhishma Shrestha",
+                "role": "Member",
+                "photo": "/figma/committee-11.png",
+                "description": "Dr Bhishma Shrestha"
+              },
+              {
+                "name": "Dr Sapana Khatri",
+                "role": "Member",
+                "photo": "/figma/committee-12.png",
+                "description": "Dr Sapana Khatri"
+              }
+            ]
+          },
+          "member-directory": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Member Directory"
+          },
+          "search-members-by-name-or-filter-by": {
+            "label": "Text",
+            "type": "text",
+            "value": "Search members by name or filter by membership category."
+          },
+          "placeholder-search-by-name": {
+            "label": "Input placeholder",
+            "type": "text",
+            "value": "Search by name"
+          },
+          "all-membership-types": {
+            "label": "Text",
+            "type": "text",
+            "value": "All membership types"
+          },
+          "href-member-list": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "#member-list"
+          },
+          "view-all-members": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "View all members ›"
+          },
+          "member-count-label": {
+            "label": "Member count label",
+            "type": "text",
+            "value": "MEMBERS"
+          }
+        }
+      },
+      "membership": {
+        "label": "Membership information",
+        "fields": {
+          "membership-information": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Membership Information"
+          },
+          "become-a-member-of-the-nepalese-association": {
+            "label": "Text",
+            "type": "text",
+            "value": "Become a member of the Nepalese Association of Surgical Gastroenterology (NASG)."
+          },
+          "membership-that-advances-the-profession": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Membership that advances the profession"
+          },
+          "nasg-membership-connects-eligible-surgeons-and-allied": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "NASG membership connects eligible surgeons and allied professionals to a national community committed to stronger education, research and surgical care."
+          },
+          "life-membership": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Life Membership"
+          },
+          "prerequisite-for-life-membership": {
+            "label": "Text",
+            "type": "text",
+            "value": "Prerequisite for Life Membership"
+          },
+          "surgeons-registered-with-the-nepal-medical-council": {
+            "label": "Text",
+            "type": "text",
+            "value": "Surgeons registered with the Nepal Medical Council who fulfill any ONE of the following criteria can apply:"
+          },
+          "mch-or-equivalent-from-a-recognized-institute": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "MCh or equivalent from a recognized institute and recognized by the Nepal Medical Council as a gastrointestinal surgeon."
+          },
+          "ms-or-equivalent-from-a-recognized-institute": {
+            "label": "Text",
+            "type": "text",
+            "value": "MS or equivalent from a recognized institute with 5 years of experience in surgical gastroenterology."
+          },
+          "three-years-of-experience-following-ms-or": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "Three years of experience following MS or equivalent, with one year of clinical fellowship in surgical gastroenterology."
+          },
+          "life-membership-fee": {
+            "label": "Text",
+            "type": "text",
+            "value": "Life Membership Fee"
+          },
+          "nrs-10-000": {
+            "label": "Text",
+            "type": "text",
+            "value": "NRs. 10,000"
+          },
+          "associate-membership": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Associate Membership"
+          },
+          "prerequisite-for-associate-membership": {
+            "label": "Text",
+            "type": "text",
+            "value": "Prerequisite for Associate Membership"
+          },
+          "doctors-from-other-medical-specialties-except-surgical": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "Doctors from other medical specialties, except surgical gastroenterology, and non-medical professionals interested in NASG may apply."
+          },
+          "associate-membership-fee": {
+            "label": "Text",
+            "type": "text",
+            "value": "Associate Membership Fee"
+          },
+          "nrs-5-000": {
+            "label": "Text",
+            "type": "text",
+            "value": "NRs. 5,000"
+          },
+          "honorary-members": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Honorary Members"
+          },
+          "doctors-and-non-medical-professionals-national-or": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "Doctors and non-medical professionals, national or international, who have made important contributions to surgical gastroenterology or NASG may be recognized as honorary members by the Executive Committee."
+          }
+        }
+      },
+      "payment": {
+        "label": "Payment guidance",
+        "fields": {
+          "membership-fee-payment": {
+            "label": "Text",
+            "type": "text",
+            "value": "MEMBERSHIP FEE PAYMENT"
+          },
+          "pay-securely-through-connect-ips": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Pay securely through Connect IPS"
+          },
+          "use-the-verified-nasg-bank-details-below": {
+            "label": "Text",
+            "type": "text",
+            "value": "Use the verified NASG bank details below, then upload the payment voucher with your application."
+          },
+          "connect-ips": {
+            "label": "Text",
+            "type": "text",
+            "value": "CONNECT IPS"
+          },
+          "complete-your-payment-before-submitting-the-application": {
+            "label": "Text",
+            "type": "text",
+            "value": "Complete your payment before submitting the application."
+          },
+          "open-connect-ips-add-nasg-as-the": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "Open Connect IPS, add NASG as the beneficiary using the verified account details, and keep the successful transaction receipt."
+          },
+          "keep-your-voucher": {
+            "label": "Text",
+            "type": "text",
+            "value": "KEEP YOUR VOUCHER"
+          },
+          "upload-it-in-the-membership-application-below": {
+            "label": "Text",
+            "type": "text",
+            "value": "Upload it in the membership application below."
+          },
+          "verified-bank-account": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Verified bank account"
+          },
+          "bank": {
+            "label": "Text",
+            "type": "text",
+            "value": "BANK"
+          },
+          "himalayan-bank-maharajgunj-branch": {
+            "label": "Text",
+            "type": "text",
+            "value": "Himalayan Bank - Maharajgunj Branch"
+          },
+          "account-name": {
+            "label": "Text",
+            "type": "text",
+            "value": "ACCOUNT NAME"
+          },
+          "nepalese-asso-of-surg-gastro-nasg": {
+            "label": "Text",
+            "type": "text",
+            "value": "NEPALESE ASSO OF SURG GASTRO (NASG)"
+          },
+          "account-type": {
+            "label": "Text",
+            "type": "text",
+            "value": "ACCOUNT TYPE"
+          },
+          "current-account-npr": {
+            "label": "Text",
+            "type": "text",
+            "value": "Current Account - NPR"
+          },
+          "account-number": {
+            "label": "Text",
+            "type": "text",
+            "value": "ACCOUNT NUMBER"
+          },
+          "account-number-2": {
+            "label": "Bank account number",
+            "type": "text",
+            "value": "002 04773630016"
+          },
+          "copy-account-number": {
+            "label": "Copy account number button",
+            "type": "text",
+            "value": "Copy account number"
+          },
+          "copied": {
+            "label": "Copy confirmation",
+            "type": "text",
+            "value": "Copied!"
+          }
+        }
+      },
+      "application": {
+        "label": "Application",
+        "fields": {
+          "apply-for-membership": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Apply for Membership"
+          },
+          "download-the-form-or-submit-it-online": {
+            "label": "Text",
+            "type": "text",
+            "value": "Download the form or submit it online with the required documents and proof of payment."
+          },
+          "submit-the-completed-form-and-documents-to": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "Submit the completed form and documents to the Secretary, or send scanned copies with proof of payment to info@nasg.org.np."
+          },
+          "href-application-form": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "#application-form"
+          },
+          "download-membership-form": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Download Membership Form"
+          },
+          "personal-information": {
+            "label": "Text",
+            "type": "text",
+            "value": "PERSONAL INFORMATION"
+          },
+          "name": {
+            "label": "Text",
+            "type": "text",
+            "value": "Name"
+          },
+          "placeholder-enter-your-full-name": {
+            "label": "Input placeholder",
+            "type": "text",
+            "value": "Enter your full name"
+          },
+          "email": {
+            "label": "Text",
+            "type": "text",
+            "value": "Email"
+          },
+          "placeholder-name-example-com": {
+            "label": "Input placeholder",
+            "type": "text",
+            "value": "name@example.com"
+          },
+          "documents": {
+            "label": "Text",
+            "type": "text",
+            "value": "DOCUMENTS"
+          },
+          "label-upload-membership-form": {
+            "label": "Field label",
+            "type": "text",
+            "value": "Upload Membership Form"
+          },
+          "label-upload-payment-voucher": {
+            "label": "Field label",
+            "type": "text",
+            "value": "Upload Payment Voucher"
+          },
+          "submit-membership-form": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Submit Membership Form"
+          }
+        }
+      },
+      "hero": {
+        "label": "Page introduction",
+        "fields": {
+          "eyebrow-members": {
+            "label": "Introduction label",
+            "type": "text",
+            "value": "MEMBERS"
+          },
+          "title-our-members": {
+            "label": "Title",
+            "type": "text",
+            "value": "Our Members"
+          },
+          "description-explore-the-members-of-the-nepalese-association": {
+            "label": "Introduction text",
+            "type": "text",
+            "value": "Explore the members of the Nepalese Association of Surgical Gastroenterology."
+          }
+        }
+      },
+      "upload": {
+        "label": "Application upload instructions",
+        "fields": {
+          "drag-and-drop-files-here": {
+            "label": "Text",
+            "type": "text",
+            "value": "Drag and drop files here"
+          },
+          "pdf-png-or-docx-max-10-mb": {
+            "label": "Text",
+            "type": "text",
+            "value": "PDF, PNG or DOCX (max. 10 MB)"
+          },
+          "browse-files": {
+            "label": "Text",
+            "type": "text",
+            "value": "Browse Files"
+          },
+          "i-pdf-png-or-docx-maximum-10": {
+            "label": "Text",
+            "type": "text",
+            "value": "ⓘ PDF, PNG or DOCX · Maximum 10 MB"
+          }
+        }
+      }
+    }
+  },
+  "conference": {
+    "label": "Conference",
+    "path": "/conference",
+    "groups": {
+      "current": {
+        "label": "Upcoming conference",
+        "fields": {
+          "upcoming-conference": {
+            "label": "Text",
+            "type": "text",
+            "value": "UPCOMING CONFERENCE"
+          },
+          "4th-international-conference": {
+            "label": "Heading",
+            "type": "text",
+            "value": "4th International Conference"
+          },
+          "nasgs-annual-international-gathering-for-education-research": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "NASG’s annual international gathering for education, research, collaboration and knowledge exchange in surgical gastroenterology."
+          },
+          "conference-details-coming-soon": {
+            "label": "Text",
+            "type": "text",
+            "value": "Conference details coming soon"
+          },
+          "src-figma-conference-audience-png": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/figma/conference-audience.png"
+          },
+          "alt-conference-audience": {
+            "label": "Image description",
+            "type": "text",
+            "value": "Conference audience"
+          }
+        }
+      },
+      "introduction": {
+        "label": "About the conference",
+        "fields": {
+          "about-the-conference": {
+            "label": "Text",
+            "type": "text",
+            "value": "ABOUT THE CONFERENCE"
+          },
+          "a-platform-for-progress-in-surgical-gastroenterology": {
+            "label": "Heading",
+            "type": "text",
+            "value": "A platform for progress in surgical gastroenterology"
+          },
+          "nasg-conferences-present-excellence-through-education-research": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "NASG conferences present excellence through education, research and collaboration—bringing professionals together for meaningful knowledge and exchange."
+          },
+          "education-research": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Education & research"
+          },
+          "share-advances-in-clinical-care-and-emerging": {
+            "label": "Text",
+            "type": "text",
+            "value": "Share advances in clinical care and emerging approaches."
+          },
+          "collaboration": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Collaboration"
+          },
+          "connect-nepalese-gastroenterology-professionals-and-partners": {
+            "label": "Text",
+            "type": "text",
+            "value": "Connect Nepalese gastroenterology professionals and partners."
+          },
+          "knowledge-exchange": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Knowledge exchange"
+          },
+          "grow-care-through-shared-practice-and-discussion": {
+            "label": "Text",
+            "type": "text",
+            "value": "Grow care through shared practice and discussion."
+          }
+        }
+      },
+      "highlights": {
+        "label": "Conference highlights",
+        "fields": {
+          "highlights": {
+            "label": "Highlights",
+            "type": "collection",
+            "value": [
+              "Keynote addresses and panel discussions",
+              "Cutting-edge research",
+              "Interactive workshops and patient presentations",
+              "Networking with professionals from around the world"
+            ]
+          },
+          "previous-conference-nasg": {
+            "label": "Text",
+            "type": "text",
+            "value": "PREVIOUS CONFERENCE / NASG"
+          },
+          "3rd-international-conference": {
+            "label": "Heading",
+            "type": "text",
+            "value": "3rd International Conference"
+          },
+          "advancements-in-surgical-gastroenterology-bridging-borders-expanding": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Advancements in Surgical Gastroenterology: Bridging Borders, Expanding Horizons"
+          },
+          "date": {
+            "label": "Text",
+            "type": "text",
+            "value": "DATE"
+          },
+          "25-27-february-2024": {
+            "label": "Text",
+            "type": "text",
+            "value": "25–27 February 2024"
+          },
+          "venue": {
+            "label": "Text",
+            "type": "text",
+            "value": "VENUE"
+          },
+          "hotel-yak-yeti-kathmandu-nepal": {
+            "label": "Text",
+            "type": "text",
+            "value": "Hotel Yak & Yeti, Kathmandu, Nepal"
+          },
+          "conference-highlights": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Conference Highlights"
+          },
+          "culture-landscape-and-nepalese-hospitality": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Culture, landscape and Nepalese hospitality"
+          },
+          "hosted-in-the-kathmandu-valley-with-experiences": {
+            "label": "Text",
+            "type": "text",
+            "value": "Hosted in the Kathmandu Valley with experiences beyond the scientific sessions."
+          }
+        }
+      },
+      "fees": {
+        "label": "Registration fees",
+        "fields": {
+          "fees": {
+            "label": "Registration fee rows",
+            "type": "collection",
+            "value": [
+              [
+                "National",
+                "NPR 10,000",
+                "NPR 12,500",
+                "NPR 15,000"
+              ],
+              [
+                "International (SAARC)",
+                "$150",
+                "$200",
+                "$250"
+              ],
+              [
+                "SAARC Delegate",
+                "NPR 6,000",
+                "NPR 7,500",
+                "NPR 10,000"
+              ],
+              [
+                "Foreign delegates",
+                "$350",
+                "$450",
+                "$500"
+              ]
+            ],
+            "columns": [
+              "Category",
+              "Early bird",
+              "Regular",
+              "Late registration"
+            ]
+          },
+          "previous-conference-nasg": {
+            "label": "Text",
+            "type": "text",
+            "value": "PREVIOUS CONFERENCE / NASG"
+          },
+          "previous-conference-registration-fees": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Previous Conference Registration Fees"
+          },
+          "indicative-registration-fees-for-the-3rd-international": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "Indicative registration fees for the 3rd International Conference. These fees do not apply to the upcoming 4th conference."
+          },
+          "nasg-2024-registration": {
+            "label": "Text",
+            "type": "text",
+            "value": "NASG 2024 — registration"
+          },
+          "category": {
+            "label": "Text",
+            "type": "text",
+            "value": "Category"
+          },
+          "early-bird": {
+            "label": "Text",
+            "type": "text",
+            "value": "Early Bird"
+          },
+          "up-to-15-dec-2023": {
+            "label": "Text",
+            "type": "text",
+            "value": "Up to 15 Dec 2023"
+          },
+          "regular": {
+            "label": "Text",
+            "type": "text",
+            "value": "Regular"
+          },
+          "16-dec-10-feb": {
+            "label": "Text",
+            "type": "text",
+            "value": "16 Dec–10 Feb"
+          },
+          "after-10-feb-2024": {
+            "label": "Text",
+            "type": "text",
+            "value": "After 10 Feb 2024"
+          }
+        }
+      },
+      "abstracts": {
+        "label": "Call for abstracts",
+        "fields": {
+          "previous-conference-nasg": {
+            "label": "Text",
+            "type": "text",
+            "value": "PREVIOUS CONFERENCE / NASG"
+          },
+          "call-for-abstracts-nasg-conference-2024": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Call for Abstracts: NASG Conference 2024"
+          },
+          "submission-guidelines-from-the-3rd-international-conference": {
+            "label": "Text",
+            "type": "text",
+            "value": "Submission guidelines from the 3rd International Conference."
+          },
+          "submission-deadline": {
+            "label": "Text",
+            "type": "text",
+            "value": "SUBMISSION DEADLINE"
+          },
+          "15-february-2024": {
+            "label": "Text",
+            "type": "text",
+            "value": "15 February 2024"
+          },
+          "submission-categories": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Submission Categories"
+          },
+          "original-research": {
+            "label": "Text",
+            "type": "text",
+            "value": "Original Research"
+          },
+          "case-studies": {
+            "label": "Text",
+            "type": "text",
+            "value": "Case Studies"
+          },
+          "surgical-videos": {
+            "label": "Text",
+            "type": "text",
+            "value": "Surgical Videos"
+          },
+          "innovation-in-surgical-technique": {
+            "label": "Text",
+            "type": "text",
+            "value": "Innovation in Surgical Technique"
+          },
+          "eligibility": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Eligibility"
+          },
+          "open-to-residents-specialists-and-young-surgeons": {
+            "label": "Text",
+            "type": "text",
+            "value": "Open to residents, specialists and young surgeons"
+          },
+          "work-must-be-original-and-not-previously": {
+            "label": "Text",
+            "type": "text",
+            "value": "Work must be original and not previously presented"
+          },
+          "submission-format": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Submission Format"
+          },
+          "background-aims-methods-and-conclusion": {
+            "label": "Text",
+            "type": "text",
+            "value": "Background, Aims, Methods and Conclusion"
+          },
+          "maximum-length-300-words": {
+            "label": "Text",
+            "type": "text",
+            "value": "Maximum length: 300 words"
+          },
+          "review-process": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Review Process"
+          },
+          "reviewed-by-a-scientific-panel-presenters-are": {
+            "label": "Text",
+            "type": "text",
+            "value": "Reviewed by a scientific panel. Presenters are notified after evaluation."
+          },
+          "best-paper-awards": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Best Paper Awards"
+          },
+          "awards-for-oral-and-poster-presentations": {
+            "label": "Text",
+            "type": "text",
+            "value": "Awards for oral and poster presentations"
+          },
+          "certificates-presented-by-the-nasg": {
+            "label": "Text",
+            "type": "text",
+            "value": "Certificates presented by the NASG"
+          },
+          "submission-instructions": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Submission Instructions"
+          },
+          "submit-through-the-official-conference-website": {
+            "label": "Text",
+            "type": "text",
+            "value": "Submit through the official conference website"
+          },
+          "include-author-names-affiliations-and-email": {
+            "label": "Text",
+            "type": "text",
+            "value": "Include author names, affiliations and email"
+          },
+          "queries-abstracts-nasg-org-np": {
+            "label": "Text",
+            "type": "text",
+            "value": "Queries: abstracts@nasg.org.np"
+          }
+        }
+      },
+      "history": {
+        "label": "Previous conferences",
+        "fields": {
+          "2019": {
+            "label": "Text",
+            "type": "text",
+            "value": "2019"
+          },
+          "2024": {
+            "label": "Text",
+            "type": "text",
+            "value": "2024"
+          },
+          "previous-conferences": {
+            "label": "Text",
+            "type": "text",
+            "value": "PREVIOUS CONFERENCES"
+          },
+          "previous-conferences-2": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Previous conferences"
+          },
+          "3rd-international-conference": {
+            "label": "Text",
+            "type": "text",
+            "value": "3rd International Conference"
+          },
+          "25-27-feb-2024-kathmandu": {
+            "label": "Text",
+            "type": "text",
+            "value": "25–27 Feb 2024 · Kathmandu"
+          },
+          "href-notices-nasg-2019": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "/notices/nasg-2019"
+          },
+          "2nd-international-conference": {
+            "label": "Text",
+            "type": "text",
+            "value": "2nd International Conference"
+          },
+          "20-21-dec-2019-anupam": {
+            "label": "Text",
+            "type": "text",
+            "value": "20–21 Dec 2019 · Anupam"
+          }
+        }
+      }
+    }
+  },
+  "notices": {
+    "label": "Notices",
+    "path": "/notices",
+    "groups": {
+      "list": {
+        "label": "Notice directory",
+        "fields": {
+          "2019": {
+            "label": "Heading",
+            "type": "text",
+            "value": "2019"
+          },
+          "2026": {
+            "label": "Heading",
+            "type": "text",
+            "value": "2026"
+          },
+          "notices-data": {
+            "label": "Notice list",
+            "type": "collection",
+            "value": [
+              {
+                "slug": "nasg-2019",
+                "category": "Conference",
+                "title": "Second International Conference of NASG (NASG 2019)",
+                "date": "20–21 Dec 2019",
+                "excerpt": "Theme: GI and HPB cancers. See the organizing team and committee members.",
+                "image": "/figma/notice-03.jpeg",
+                "status": "Closed",
+                "note": "Hotel Radisson / Anupurna"
+              },
+              {
+                "slug": "stroke-neurology",
+                "category": "Conference",
+                "title": "6th Annual Conference On Stroke And Neurological Disorders",
+                "date": "04 Sep 2025",
+                "excerpt": "Stroke Meet 2019 brings experts together to advance stroke and neurology care.",
+                "image": "/figma/notice-03.jpeg",
+                "status": "Open",
+                "note": "19–20 Feb 2027 · Pokhara"
+              },
+              {
+                "slug": "usa-session",
+                "category": "Training",
+                "title": "USA Information Session",
+                "date": "14 May 2019",
+                "excerpt": "Popular Programs: Data Science, Business Analytics, Engineering, Business, Finance, MBA, Health Services Management, Marketing, Information Systems, Software Engineering.",
+                "image": "/figma/notice-04.jpeg",
+                "status": "Open",
+                "note": ""
+              },
+              {
+                "slug": "ropain-festival",
+                "category": "Guidelines",
+                "title": "Ropain | The Rice Planting Festival 2019",
+                "date": "12 Aug 2025",
+                "excerpt": "Celebrate Nepal’s rice-planting festival in Khokana.",
+                "image": "/figma/notice-06.jpeg",
+                "status": "Closed",
+                "note": ""
+              }
+            ]
+          },
+          "all-notices": {
+            "label": "Text",
+            "type": "text",
+            "value": "All notices"
+          },
+          "conferences": {
+            "label": "Text",
+            "type": "text",
+            "value": "Conferences"
+          },
+          "training": {
+            "label": "Text",
+            "type": "text",
+            "value": "Training"
+          },
+          "membership": {
+            "label": "Text",
+            "type": "text",
+            "value": "Membership"
+          },
+          "guidelines": {
+            "label": "Text",
+            "type": "text",
+            "value": "Guidelines"
+          },
+          "placeholder-search-notices": {
+            "label": "Input placeholder",
+            "type": "text",
+            "value": "Search notices"
+          },
+          "1-notice": {
+            "label": "Text",
+            "type": "text",
+            "value": "1 notice"
+          },
+          "src-figma-notice-02-jpeg": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/figma/notice-02.jpeg"
+          },
+          "alt-nasg-conference-meeting": {
+            "label": "Image description",
+            "type": "text",
+            "value": "NASG conference meeting"
+          },
+          "important": {
+            "label": "Text",
+            "type": "text",
+            "value": "Important"
+          },
+          "14-september-2026": {
+            "label": "Text",
+            "type": "text",
+            "value": "· 14 September 2026"
+          },
+          "call-for-abstracts-12th-national-conference": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Call for abstracts: 12th National Conference"
+          },
+          "members-can-send-their-research-audits-and": {
+            "label": "Text",
+            "type": "text",
+            "value": "Members can send their research, audits, and case reports to present at the conference."
+          },
+          "last-date": {
+            "label": "Text",
+            "type": "text",
+            "value": "Last date"
+          },
+          "30-november-2026": {
+            "label": "Text",
+            "type": "text",
+            "value": "30 November 2026"
+          },
+          "conference": {
+            "label": "Text",
+            "type": "text",
+            "value": "Conference"
+          },
+          "19-20-feb-2027-pokhara": {
+            "label": "Text",
+            "type": "text",
+            "value": "19–20 Feb 2027 · Pokhara"
+          },
+          "href-notices-nasg-2019": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "/notices/nasg-2019"
+          },
+          "read-the-notice": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Read the notice"
+          },
+          "href-notices-nasg-2019-2": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "/notices/nasg-2019"
+          },
+          "submit-an-abstract": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Submit an abstract  ›"
+          },
+          "notices": {
+            "label": "Text",
+            "type": "text",
+            "value": "notices"
+          },
+          "showing-all": {
+            "label": "Text",
+            "type": "text",
+            "value": "Showing all"
+          },
+          "notices-2": {
+            "label": "Text",
+            "type": "text",
+            "value": "notices"
+          }
+        }
+      },
+      "hero": {
+        "label": "Page introduction",
+        "fields": {
+          "eyebrow-": {
+            "label": "Introduction label",
+            "type": "text",
+            "value": ""
+          },
+          "title-notices": {
+            "label": "Title",
+            "type": "text",
+            "value": "Notices"
+          },
+          "description-announcements-calls-for-abstracts-training-and-membership": {
+            "label": "Introduction text",
+            "type": "text",
+            "value": "Announcements, calls for abstracts, training and membership updates from the NASG office."
+          }
+        }
+      }
+    }
+  },
+  "notice-detail": {
+    "label": "Notice details",
+    "path": "/notices/nasg-2019",
+    "groups": {
+      "details": {
+        "label": "Notice details",
+        "fields": {
+          "notice-details": {
+            "label": "Notice records",
+            "type": "collection",
+            "value": [
+              {
+                "slug": "nasg-2019",
+                "kicker": "Conference · Past event",
+                "title": "Second International Conference of Nepalese Association of Surgical Gastroenterology",
+                "subtitle": "NASG 2019",
+                "theme": "GI and HPB Cancers",
+                "date": "20–21 December 2019",
+                "venue": "Hotel Radisson / Anupurna",
+                "organiser": "NASG",
+                "image": "/figma/notice-03.jpeg",
+                "chairman": "Dr Paleswar Joshi Lakhey",
+                "secretary": "Dr Rabin Koirala",
+                "description": "Second International Conference of Nepalese Association of Surgical Gastroenterology"
+              },
+              {
+                "slug": "conference-registration",
+                "kicker": "Conference · Upcoming",
+                "title": "Early registration for the 12th National Conference is now open",
+                "subtitle": "12th National Conference",
+                "theme": "Surgical Gastroenterology",
+                "date": "19–20 February 2027",
+                "venue": "Pokhara, Gandaki Province",
+                "organiser": "NASG",
+                "image": "/figma/gallery-02.png",
+                "chairman": "Prof. (Dr) Rabin Koirala",
+                "secretary": "Dr Prabin BB Maharjan",
+                "description": "Early registration for the 12th National Conference is now open"
+              },
+              {
+                "slug": "regional-training-cme",
+                "kicker": "Training · Open",
+                "title": "Regional training programme (CME)",
+                "subtitle": "Continuing Medical Education",
+                "theme": "Surgical Skills Development",
+                "date": "27 August 2026",
+                "venue": "To be announced",
+                "organiser": "NASG",
+                "image": "/figma/gallery-04.png",
+                "chairman": "Prof. (Dr) Rabin Koirala",
+                "secretary": "Dr Prabin BB Maharjan",
+                "description": "Regional training programme (CME)"
+              },
+              {
+                "slug": "safe-surgical-practice",
+                "kicker": "Guidelines · Published",
+                "title": "New guide on safe surgical practice",
+                "subtitle": "Practice Guidelines",
+                "theme": "Patient Safety",
+                "date": "12 August 2026",
+                "venue": "N/A",
+                "organiser": "NASG",
+                "image": "/figma/gallery-05.png",
+                "chairman": "Prof. (Dr) Rabin Koirala",
+                "secretary": "Dr Prabin BB Maharjan",
+                "description": "New guide on safe surgical practice"
+              },
+              {
+                "slug": "membership-renewal",
+                "kicker": "Membership · Reminder",
+                "title": "Reminder: renew your membership",
+                "subtitle": "Membership Renewal",
+                "theme": "Membership",
+                "date": "04 August 2026",
+                "venue": "N/A",
+                "organiser": "NASG",
+                "image": "/figma/gallery-06.png",
+                "chairman": "Prof. (Dr) Rabin Koirala",
+                "secretary": "Dr Prabin BB Maharjan",
+                "description": "Reminder: renew your membership"
+              }
+            ]
+          },
+          "committees": {
+            "label": "Organizing committees",
+            "type": "collection",
+            "value": [
+              "Scientific committee",
+              "Reception and registration committee",
+              "Finance committee"
+            ]
+          },
+          "theme": {
+            "label": "Text",
+            "type": "text",
+            "value": "Theme"
+          },
+          "date": {
+            "label": "Text",
+            "type": "text",
+            "value": "Date"
+          },
+          "venue": {
+            "label": "Text",
+            "type": "text",
+            "value": "Venue"
+          },
+          "organised-by": {
+            "label": "Text",
+            "type": "text",
+            "value": "Organised by"
+          },
+          "organizing-team": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Organizing team"
+          },
+          "organising-chairman": {
+            "label": "Text",
+            "type": "text",
+            "value": "Organising chairman"
+          },
+          "organising-secretary": {
+            "label": "Text",
+            "type": "text",
+            "value": "Organising secretary"
+          },
+          "committees-2": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Committees"
+          },
+          "chairman-and-committee-members": {
+            "label": "Text",
+            "type": "text",
+            "value": "Chairman and committee members"
+          },
+          "member-secretariat": {
+            "label": "Text",
+            "type": "text",
+            "value": "Member secretariat"
+          },
+          "mr-arjun-chand": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Mr Arjun Chand"
+          },
+          "mobile": {
+            "label": "Text",
+            "type": "text",
+            "value": "Mobile"
+          },
+          "9851206644": {
+            "label": "Text",
+            "type": "text",
+            "value": "9851206644"
+          },
+          "phone": {
+            "label": "Text",
+            "type": "text",
+            "value": "Phone"
+          },
+          "01-4477340": {
+            "label": "Text",
+            "type": "text",
+            "value": "01-4477340"
+          },
+          "unavailable-title": {
+            "label": "Unavailable notice heading",
+            "type": "text",
+            "value": "Notice unavailable"
+          },
+          "back-to-notices": {
+            "label": "Back to notices link",
+            "type": "text",
+            "value": "Back to notices"
+          }
+        }
+      },
+      "reply": {
+        "label": "Reply form",
+        "fields": {
+          "leave-a-reply": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Leave a reply"
+          },
+          "placeholder-share-a-question-or-thought-about-this": {
+            "label": "Input placeholder",
+            "type": "text",
+            "value": "Share a question or thought about this notice..."
+          },
+          "placeholder-your-full-name": {
+            "label": "Input placeholder",
+            "type": "text",
+            "value": "Your full name"
+          },
+          "placeholder-you-example-com": {
+            "label": "Input placeholder",
+            "type": "text",
+            "value": "you@example.com"
+          },
+          "placeholder-https": {
+            "label": "Input placeholder",
+            "type": "text",
+            "value": "https://"
+          },
+          "post-comment": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Post comment"
+          }
+        }
+      }
+    }
+  },
+  "gallery": {
+    "label": "Gallery",
+    "path": "/gallery",
+    "groups": {
+      "albums": {
+        "label": "Photo albums",
+        "fields": {
+          "galleries": {
+            "label": "Albums and photos",
+            "type": "collection",
+            "value": [
+              {
+                "title": "Health Conference Kathmandu",
+                "photos": [
+                  {
+                    "photo": "/figma/gallery-01.png",
+                    "description": "Health Conference Kathmandu 1"
+                  },
+                  {
+                    "photo": "/figma/gallery-02.png",
+                    "description": "Health Conference Kathmandu 2"
+                  },
+                  {
+                    "photo": "/figma/gallery-03.png",
+                    "description": "Health Conference Kathmandu 3"
+                  },
+                  {
+                    "photo": "/figma/gallery-04.png",
+                    "description": "Health Conference Kathmandu 4"
+                  },
+                  {
+                    "photo": "/figma/gallery-05.png",
+                    "description": "Health Conference Kathmandu 5"
+                  },
+                  {
+                    "photo": "/figma/gallery-06.png",
+                    "description": "Health Conference Kathmandu 6"
+                  },
+                  {
+                    "photo": "/figma/gallery-07.png",
+                    "description": "Health Conference Kathmandu 7"
+                  },
+                  {
+                    "photo": "/figma/gallery-08.png",
+                    "description": "Health Conference Kathmandu 8"
+                  }
+                ]
+              },
+              {
+                "title": "Health Event Nepal",
+                "photos": [
+                  {
+                    "photo": "/figma/gallery-08.png",
+                    "description": "Health Event Nepal 1"
+                  },
+                  {
+                    "photo": "/figma/gallery-05.png",
+                    "description": "Health Event Nepal 2"
+                  },
+                  {
+                    "photo": "/figma/gallery-09.png",
+                    "description": "Health Event Nepal 3"
+                  },
+                  {
+                    "photo": "/figma/gallery-10.png",
+                    "description": "Health Event Nepal 4"
+                  },
+                  {
+                    "photo": "/figma/gallery-11.png",
+                    "description": "Health Event Nepal 5"
+                  },
+                  {
+                    "photo": "/figma/gallery-12.png",
+                    "description": "Health Event Nepal 6"
+                  },
+                  {
+                    "photo": "/figma/gallery-01.png",
+                    "description": "Health Event Nepal 7"
+                  },
+                  {
+                    "photo": "/figma/gallery-02.png",
+                    "description": "Health Event Nepal 8"
+                  }
+                ]
+              }
+            ]
+          },
+          "album": {
+            "label": "Text",
+            "type": "text",
+            "value": "Album ·"
+          },
+          "photos": {
+            "label": "Text",
+            "type": "text",
+            "value": "photos"
+          },
+          "view-all": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "View all"
+          },
+          "photos-2": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "photos ›"
+          },
+          "view-all-photos": {
+            "label": "Text",
+            "type": "text",
+            "value": "View all photos"
+          }
+        }
+      },
+      "hero": {
+        "label": "Page introduction",
+        "fields": {
+          "eyebrow-gallery": {
+            "label": "Introduction label",
+            "type": "text",
+            "value": "GALLERY"
+          },
+          "title-the-association-in-practice": {
+            "label": "Title",
+            "type": "text",
+            "value": "The association, in practice."
+          },
+          "description-a-visual-record-of-learning-collaboration-and": {
+            "label": "Introduction text",
+            "type": "text",
+            "value": "A visual record of learning, collaboration, and professional exchange across NASG activities."
+          }
+        }
+      },
+      "lightbox": {
+        "label": "Photo viewer",
+        "fields": {
+          "aria-label-close-lightbox": {
+            "label": "Accessible label",
+            "type": "text",
+            "value": "Close lightbox"
+          },
+          "aria-label-previous-photo": {
+            "label": "Accessible label",
+            "type": "text",
+            "value": "Previous photo"
+          },
+          "aria-label-next-photo": {
+            "label": "Accessible label",
+            "type": "text",
+            "value": "Next photo"
+          }
+        }
+      }
+    }
+  },
+  "contact": {
+    "label": "Contact",
+    "path": "/contact",
+    "groups": {
+      "contact": {
+        "label": "Office and enquiry form",
+        "fields": {
+          "get-in-touch": {
+            "label": "Text",
+            "type": "text",
+            "value": "GET IN TOUCH"
+          },
+          "contact-details": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Contact Details"
+          },
+          "mr-arjun-chand": {
+            "label": "Text",
+            "type": "text",
+            "value": "Mr. Arjun Chand"
+          },
+          "office-secretary": {
+            "label": "Text",
+            "type": "text",
+            "value": "Office Secretary"
+          },
+          "apollo-information-center": {
+            "label": "Text",
+            "type": "text",
+            "value": "⌖ Apollo Information Center,"
+          },
+          "kathmandu-nepal": {
+            "label": "Text",
+            "type": "text",
+            "value": "Kathmandu, Nepal"
+          },
+          "contact-nasg-org-np": {
+            "label": "Text",
+            "type": "text",
+            "value": "✉ contact@nasg.org.np"
+          },
+          "977-9851206644": {
+            "label": "Text",
+            "type": "text",
+            "value": "⌕ +977-9851206644"
+          },
+          "send-an-enquiry": {
+            "label": "Heading",
+            "type": "text",
+            "value": "Send an enquiry"
+          },
+          "fields-marked-with-are-required-well-get": {
+            "label": "Text",
+            "type": "text",
+            "value": "Fields marked with * are required. We'll get back to you within 24 hours."
+          },
+          "first-name": {
+            "label": "Text",
+            "type": "text",
+            "value": "First name *"
+          },
+          "placeholder-enter-your-first-name": {
+            "label": "Input placeholder",
+            "type": "text",
+            "value": "Enter your first name"
+          },
+          "last-name": {
+            "label": "Text",
+            "type": "text",
+            "value": "Last name *"
+          },
+          "placeholder-enter-your-last-name": {
+            "label": "Input placeholder",
+            "type": "text",
+            "value": "Enter your last name"
+          },
+          "email": {
+            "label": "Text",
+            "type": "text",
+            "value": "Email *"
+          },
+          "placeholder-enter-your-email-address": {
+            "label": "Input placeholder",
+            "type": "text",
+            "value": "Enter your email address"
+          },
+          "phone-number": {
+            "label": "Text",
+            "type": "text",
+            "value": "Phone Number"
+          },
+          "placeholder-977": {
+            "label": "Input placeholder",
+            "type": "text",
+            "value": "+977"
+          },
+          "description": {
+            "label": "Text",
+            "type": "text",
+            "value": "Description"
+          },
+          "placeholder-write-your-message-here": {
+            "label": "Input placeholder",
+            "type": "text",
+            "value": "Write your message here..."
+          },
+          "send": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Send"
+          }
+        }
+      },
+      "hero": {
+        "label": "Page introduction",
+        "fields": {
+          "eyebrow-contact-us": {
+            "label": "Introduction label",
+            "type": "text",
+            "value": "CONTACT US"
+          },
+          "title-start-a-conversation-with-nasg": {
+            "label": "Title",
+            "type": "text",
+            "value": "Start a conversation with NASG."
+          },
+          "description-contact-the-secretariat-for-membership-conference-education": {
+            "label": "Introduction text",
+            "type": "text",
+            "value": "Contact the secretariat for membership, conference, education, and general association enquiries."
+          }
+        }
+      }
+    }
+  },
+  "leadership": {
+    "label": "Leadership messages",
+    "path": "/president-message",
+    "groups": {
+      "president": {
+        "label": "President’s message",
+        "fields": {
+          "src-assets-president-png": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/assets/president.png"
+          },
+          "alt-prof-dr-sanjaya-paudyal": {
+            "label": "Image description",
+            "type": "text",
+            "value": "Prof. Dr. Sanjaya Paudyal"
+          },
+          "presidential-message-2026-2028": {
+            "label": "Text",
+            "type": "text",
+            "value": "PRESIDENTIAL MESSAGE · 2026–2028"
+          },
+          "it-is-my-great-honor-and-privilege": {
+            "label": "Quote",
+            "type": "multiline",
+            "value": "“It is my great honor and privilege to serve as the fifth President of the Nepalese Association of Surgical Gastroenterology (NASG) for the tenure of 2026-2028.”"
+          },
+          "dear-esteemed-members-colleagues-and-friends-of": {
+            "label": "Text",
+            "type": "text",
+            "value": "Dear Esteemed Members, Colleagues, and Friends of the Nepalese Association of Surgical Gastroenterology,"
+          },
+          "it-is-my-great-honor-and-privilege-2": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "It is my great honor and privilege to serve as the fifth President of the Nepalese Association of Surgical Gastroenterology (NASG) for the tenure of 2026-2028. I extend my warm greetings and sincere appreciation to all our members whose dedication and contributions have helped advance surgical gastroenterology in Nepal."
+          },
+          "nasg-was-established-in-year-2012-to": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "NASG was established in year 2012 to bring together surgeons with a shared interest in gastrointestinal, hepatobiliary, pancreatic, colorectal, and related surgical disciplines. Over the years, overcoming many challenges, it has evolved into an important platform for academic exchange, continuing medical education, professional collaboration, research, and advancement of surgical practice."
+          },
+          "as-surgical-gastroenterology-continues-to-evolve-we": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "As surgical gastroenterology continues to evolve, we must remain committed to lifelong learning, evidence-based practice, research, innovation, and the adoption of contemporary surgical techniques and technologies. Above all, our efforts must remain focused on providing safe, ethical, compassionate, and high-quality care to our patients."
+          },
+          "during-my-tenure-i-hope-to-further": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "During my tenure, I hope to further strengthen NASG as a platform for academic excellence, research, professional development, and collaboration. We will continue to promote CME programs, conferences, workshops, skills training, and research opportunities, while encouraging young surgeons and trainees to actively participate in academic activities and contribute to the future of our specialty."
+          },
+          "i-firmly-believe-that-the-strength-of": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "I firmly believe that the strength of NASG lies in its members. I encourage all surgeons interested in surgical gastroenterology to join and actively contribute to our association. Let us foster an inclusive environment where knowledge and experience are shared, young colleagues are encouraged, and meaningful national and international collaborations are developed."
+          },
+          "with-unity-mutual-respect-and-a-shared": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "With unity, mutual respect, and a shared commitment to excellence, I am confident that NASG will achieve greater milestones and contribute meaningfully to the advancement of surgical gastroenterology and patient care in Nepal."
+          },
+          "i-sincerely-thank-our-past-and-present": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "I sincerely thank our past and present office bearers, senior colleagues, members, trainees, and well-wishers for their invaluable contributions. I look forward to your continued support and active participation as we take NASG forward."
+          },
+          "nasg-is-our-common-platform-and-its": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "NASG is our common platform, and its future depends on our collective commitment. Let us work together, learn together, and grow together—for the advancement of our profession and, above all, for the benefit of our patients."
+          },
+          "with-warm-regards-and-best-wishes": {
+            "label": "Text",
+            "type": "text",
+            "value": "With warm regards and best wishes,"
+          },
+          "prof-dr-sanjaya-paudyal": {
+            "label": "Text",
+            "type": "text",
+            "value": "Prof. Dr. Sanjaya Paudyal"
+          },
+          "president-nepalese-association-of-surgical-gastroenterology-nasg": {
+            "label": "Text",
+            "type": "text",
+            "value": "President, Nepalese Association of Surgical Gastroenterology (NASG)"
+          }
+        }
+      },
+      "secretary": {
+        "label": "General secretary’s message",
+        "fields": {
+          "src-figma-committee-04-png": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/figma/committee-04.png"
+          },
+          "alt-prof-dr-tanka-prasad-bohara": {
+            "label": "Image description",
+            "type": "text",
+            "value": "Prof. Dr. Tanka Prasad Bohara"
+          },
+          "general-secretarys-message-2026": {
+            "label": "Text",
+            "type": "text",
+            "value": "GENERAL SECRETARY’S MESSAGE · 2026"
+          },
+          "it-is-both-an-honour-and-a": {
+            "label": "Quote",
+            "type": "multiline",
+            "value": "“It is both an honour and a privilege to serve the Nepalese Association of Surgical Gastroenterology (NASG) as its General Secretary.”"
+          },
+          "my-association-with-nasg-dates-back-to": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "My association with NASG dates back to 2013, when I had the privilege of serving as its Founding Joint Secretary. Over the years, I have witnessed the association grow, evolve, and establish itself as an important platform for advancing GI and HPB surgery in Nepal. Being part of this journey, from its formative days to my present responsibility as General Secretary in 2026, has been a truly rewarding experience."
+          },
+          "nasg-is-more-than-just-a-professional": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "NASG is more than just a professional organization. It represents a shared vision of bringing together surgeons, fostering academic exchange, encouraging research, promoting surgical education, and improving the standards of GI and HPB surgical care in Nepal. Our academic activities, conferences, workshops, and collaborative initiatives reflect our collective commitment to these goals."
+          },
+          "as-we-move-forward-our-focus-will": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "As we move forward, our focus will remain on strengthening academic activities, creating opportunities for young surgeons and trainees, encouraging research and innovation, and building meaningful collaborations with national and international colleagues. I strongly believe that the continued growth of NASG depends on the active participation, collective wisdom, and shared commitment of all its members."
+          },
+          "i-sincerely-thank-our-senior-colleagues-past": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "I sincerely thank our senior colleagues, past and present office bearers, executive committee members, teachers, mentors, and all members for their continued guidance, encouragement, and support. Their contributions have been instrumental in shaping NASG into what it is today."
+          },
+          "it-has-been-a-privilege-to-be": {
+            "label": "Text",
+            "type": "multiline",
+            "value": "It has been a privilege to be part of this journey since 2013, and I look forward to working together to take NASG to greater heights."
+          },
+          "together-let-us-continue-to-learn-collaborate": {
+            "label": "Text",
+            "type": "text",
+            "value": "Together, let us continue to learn, collaborate, and advance GI and HPB surgery in Nepal."
+          },
+          "prof-dr-tanka-prasad-bohara": {
+            "label": "Text",
+            "type": "text",
+            "value": "Prof. Dr. Tanka Prasad Bohara"
+          },
+          "general-secretary-nepalese-association-of-surgical-gastroenterology": {
+            "label": "Text",
+            "type": "text",
+            "value": "General Secretary, Nepalese Association of Surgical Gastroenterology (NASG)"
+          }
+        }
+      },
+      "hero": {
+        "label": "Page introduction",
+        "fields": {
+          "eyebrow-leadership-messages-2026-2028": {
+            "label": "Introduction label",
+            "type": "text",
+            "value": "LEADERSHIP MESSAGES · 2026–2028"
+          },
+          "title-messages-from-the-president-general-secretary": {
+            "label": "Title",
+            "type": "text",
+            "value": "Messages from the President & General Secretary."
+          },
+          "description-reflections-on-nasgs-work-priorities-and-responsibility": {
+            "label": "Introduction text",
+            "type": "text",
+            "value": "Reflections on NASG’s work, priorities, and responsibility to patients and colleagues."
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "label": "Header and footer",
+    "path": "/",
+    "groups": {
+      "footer": {
+        "label": "Footer",
+        "fields": {
+          "explore": {
+            "label": "Explore links",
+            "type": "collection",
+            "value": [
+              [
+                "Home",
+                "/"
+              ],
+              [
+                "About Us",
+                "/about"
+              ],
+              [
+                "Committee",
+                "/committee"
+              ],
+              [
+                "President's Message",
+                "/president-message"
+              ],
+              [
+                "Members",
+                "/members"
+              ]
+            ],
+            "columns": [
+              "Label",
+              "Link"
+            ]
+          },
+          "updates": {
+            "label": "Updates links",
+            "type": "collection",
+            "value": [
+              [
+                "Notices",
+                "/notices"
+              ],
+              [
+                "Gallery",
+                "/gallery"
+              ],
+              [
+                "Conference",
+                "/conference"
+              ],
+              [
+                "Contact",
+                "/contact"
+              ]
+            ],
+            "columns": [
+              "Label",
+              "Link"
+            ]
+          },
+          "src-assets-logo-png": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/assets/logo.png"
+          },
+          "alt-nasg": {
+            "label": "Image description",
+            "type": "text",
+            "value": "NASG"
+          },
+          "nasg": {
+            "label": "Text",
+            "type": "text",
+            "value": "NASG"
+          },
+          "nepalese-association-of-surgical-gastroenterology-nasg": {
+            "label": "Text",
+            "type": "text",
+            "value": "Nepalese Association of Surgical Gastroenterology (NASG)"
+          },
+          "href-": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "#"
+          },
+          "aria-label-facebook": {
+            "label": "Accessible label",
+            "type": "text",
+            "value": "Facebook"
+          },
+          "href--2": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "#"
+          },
+          "aria-label-youtube": {
+            "label": "Accessible label",
+            "type": "text",
+            "value": "YouTube"
+          },
+          "title-explore": {
+            "label": "Title",
+            "type": "text",
+            "value": "Explore"
+          },
+          "title-updates": {
+            "label": "Title",
+            "type": "text",
+            "value": "Updates"
+          },
+          "contact-us": {
+            "label": "Text",
+            "type": "text",
+            "value": "Contact Us"
+          },
+          "apollo-information-center": {
+            "label": "Text",
+            "type": "text",
+            "value": "Apollo Information Center,"
+          },
+          "kathmandu-nepal": {
+            "label": "Text",
+            "type": "text",
+            "value": "Kathmandu, Nepal"
+          },
+          "977-1-000-0000": {
+            "label": "Text",
+            "type": "text",
+            "value": "+977 1 [000 0000]"
+          },
+          "info-nasg-org-np": {
+            "label": "Text",
+            "type": "text",
+            "value": "info@nasg.org.np"
+          },
+          "2026-nasg-all-rights-reserved": {
+            "label": "Text",
+            "type": "text",
+            "value": "© 2026 NASG. All rights reserved."
+          },
+          "content-is-managed-by-the-nasg-secretariat": {
+            "label": "Text",
+            "type": "text",
+            "value": "Content is managed by the NASG secretariat"
+          }
+        }
+      },
+      "header": {
+        "label": "Header",
+        "fields": {
+          "nav-items": {
+            "label": "Navigation links",
+            "type": "collection",
+            "value": [
+              [
+                "Home",
+                "/"
+              ],
+              [
+                "About Us",
+                "/about"
+              ],
+              [
+                "Committee",
+                "/committee"
+              ],
+              [
+                "Members",
+                "/members"
+              ],
+              [
+                "Conference",
+                "/conference"
+              ],
+              [
+                "Notices",
+                "/notices"
+              ],
+              [
+                "Gallery",
+                "/gallery"
+              ],
+              [
+                "Contact",
+                "/contact"
+              ]
+            ],
+            "columns": [
+              "Label",
+              "Link"
+            ]
+          },
+          "href-": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "/"
+          },
+          "aria-label-nasg-home": {
+            "label": "Accessible label",
+            "type": "text",
+            "value": "NASG home"
+          },
+          "src-assets-logo-png": {
+            "label": "Photo",
+            "type": "image",
+            "value": "/assets/logo.png"
+          },
+          "alt-nasg": {
+            "label": "Image description",
+            "type": "text",
+            "value": "NASG"
+          },
+          "aria-label-main-navigation": {
+            "label": "Accessible label",
+            "type": "text",
+            "value": "Main navigation"
+          },
+          "href-members-apply": {
+            "label": "Link destination",
+            "type": "link",
+            "value": "/members#apply"
+          },
+          "apply-for-membership": {
+            "label": "Link or button text",
+            "type": "text",
+            "value": "Apply for Membership"
+          },
+          "aria-label-open-navigation": {
+            "label": "Accessible label",
+            "type": "text",
+            "value": "Open navigation"
+          }
+        }
+      }
+    }
+  }
+}

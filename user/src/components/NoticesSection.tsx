@@ -1,17 +1,18 @@
-const notices = [
-  { date: '04 Sep 2026', status: 'Open', title: 'Early registration for the conference is now open', body: 'Delegates, trainees and invited guests can now register.', open: true },
-  { date: '27 Aug 2026', status: 'Open', title: 'Regional training programme (CME)', body: 'A short learning programme for doctors working across the provinces.', open: true },
-  { date: '12 Aug 2026', status: 'Closed', title: 'New guide on safe surgical practice', body: 'The new practice note shares updated advice on patient safety.', open: false },
-]
+import { useWebsiteContent } from '../website-content'
+
 
 export function NoticesSection() {
+  const edit = useWebsiteContent("home")
+  const notices = edit.data<{date:string;status:string;title:string;body:string;open:boolean}[]>("notices.notices")
+  if (!edit.show("notices")) return null
+
   return (
     <section className="notices-section" id="notices">
       <div className="container">
-        <div className="section-header"><div><h2>Latest notices</h2><p>News and updates from the NASG office.</p></div><a className="inline-link blue-link" href="#notices">See all notices<img src="/assets/notice-chevron.svg" alt="" /></a></div>
+        <div className="section-header"><div><h2>{edit.text("notices.latest-notices")}</h2><p>{edit.text("notices.news-and-updates-from-the-nasg-office")}</p></div><a className="inline-link blue-link" href={edit.link("notices.href-notices")}>{edit.text("notices.see-all-notices")}<img src="/assets/notice-chevron.svg" alt="" /></a></div>
         <article className="featured-notice">
-          <div className="featured-meta"><div><b>Important</b><span>14 September 2026</span></div><div><span>Last date</span><strong>30 November 2026</strong></div></div>
-          <div className="featured-main"><div><h3>Call for abstracts: 12th National Conference</h3><p>Members can send their research, audits and case reports to present at the conference.</p></div><div className="featured-bottom"><span><img src="/assets/notice-clock.svg" alt="" />Last date: 30 Nov 2026</span><a className="inline-link blue-link" href="#notices">Read the notice<img src="/assets/notice-chevron-accent.svg" alt="" /></a></div></div>
+          <div className="featured-meta"><div><b>{edit.text("notices.important")}</b><span>{edit.text("notices.14-september-2026")}</span></div><div><span>{edit.text("notices.last-date")}</span><strong>{edit.text("notices.30-november-2026")}</strong></div></div>
+          <div className="featured-main"><div><h3>{edit.text("notices.call-for-abstracts-12th-national-conference")}</h3><p>{edit.text("notices.members-can-send-their-research-audits-and")}</p></div><div className="featured-bottom"><span><img src="/assets/notice-clock.svg" alt="" />{edit.text("notices.last-date-30-nov-2026")}</span><a className="inline-link blue-link" href={edit.link("notices.href-notices-2")}>{edit.text("notices.read-the-notice")}<img src="/assets/notice-chevron-accent.svg" alt="" /></a></div></div>
         </article>
         <div className="notice-grid">
           {notices.map((notice) => <article className="notice-card" key={notice.title}><div className="notice-card-meta"><span>{notice.date}</span><span className={notice.open ? 'status open' : 'status closed'}><img src={notice.open ? '/assets/dot-open.svg' : '/assets/dot-closed.svg'} alt="" />{notice.status}</span></div><h3>{notice.title}</h3><p>{notice.body}</p></article>)}

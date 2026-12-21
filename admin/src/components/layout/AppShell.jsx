@@ -1,6 +1,8 @@
 import { useCallback, useMemo, useRef, useState } from 'react';
 import { Outlet, NavLink, useLocation, useNavigate } from 'react-router-dom';
+import { useQuery } from '@tanstack/react-query';
 import { useAuth } from '../../context/AuthContext';
+import { listWebsitePages, websiteQueryKey } from '../../api/website';
 import { Icon } from '../ui/Icons';
 import dashboardIcon from '../../assets/figma/dashboard.svg';
 import newsIcon from '../../assets/figma/news.svg';
@@ -53,6 +55,11 @@ export default function AppShell() {
   const location = useLocation();
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+  const canEditWebsite = ['Admin', 'Editor'].includes(auth?.role);
+  const { data: managedPages } = useQuery({
+    queryKey: websiteQueryKey, queryFn: listWebsitePages, enabled: canEditWebsite,
+  });
+  const isWebsitePage = location.pathname.startsWith('/website-pages');
   const [toast, setToast] = useState({ show: false, message: '' });
   const toastTimer = useRef(null);
   const isNewsPage = location.pathname === '/news';
@@ -92,6 +99,17 @@ export default function AppShell() {
               <SidebarLink route="/" end label="Dashboard" asset={dashboardIcon} onClick={closeSidebar} />
             </div>
 
+            {canEditWebsite && (
+              <section className="figma-nav-group">
+                <SidebarLink route="/website-pages" end label="Website Pages" asset={newsIcon} onClick={closeSidebar} />
+                <details open={isWebsitePage}>
+                  <summary className="figma-nav-label website-nav-label">Pages and layout</summary>
+                  {managedPages?.map(page => <SidebarLink key={page.key} route={'/website-pages/' + page.key}
+                    label={page.label} asset={newsIcon} end onClick={closeSidebar} />)}
+                </details>
+              </section>
+            )}
+
             <section className="figma-nav-group">
               <p className="figma-nav-label">Content</p>
               {contentTabs.map(tab => <SidebarLink key={tab.route} {...tab} onClick={closeSidebar} />)}
@@ -123,7 +141,7 @@ export default function AppShell() {
         <div className="main-shell">
           <header className={`topbar${isNewsPage ? ' news-topbar' : ''}`}>
             <div className="topbar-left">
-              <div className="crumb"><span>CRM</span><Icon name="chevron" />{isNewsPage && <><span>Content</span><Icon name="chevron" /></>}<strong>{routeLabel(location.pathname)}</strong></div>
+              <div className="crumb"><span>CRM</span><Icon name="chevron" />{isNewsPage && <><span>Content</span><Icon name="chevron" /></>}<strong>{isWebsitePage ? 'Website Pages' : routeLabel(location.pathname)}</strong></div>
             </div>
             <div className="topbar-actions">
               <span className="avatar" aria-label="Account">{initials}</span>

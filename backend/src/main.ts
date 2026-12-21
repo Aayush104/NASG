@@ -34,7 +34,7 @@ async function bootstrap(): Promise<void> {
   SwaggerModule.setup('swagger', app, SwaggerModule.createDocument(app, swagger));
 
   const port = config.getOrThrow<number>('PORT');
-  await app.listen(port, '0.0.0.0');
+  await app.listen(port, config.get<string>('HOST') || '0.0.0.0');
   logger.log(`CRM CMS API listening on http://localhost:${port}`);
 }
 

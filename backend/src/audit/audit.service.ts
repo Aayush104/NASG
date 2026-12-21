@@ -1,13 +1,14 @@
 import { Injectable } from '@nestjs/common';
 import { PrismaService } from '../prisma/prisma.service.js';
+import type { Prisma } from '../generated/prisma/client.js';
 
 @Injectable()
 export class AuditService {
   constructor(private readonly prisma: PrismaService) {}
 
-  async log(action: string, module: string, description: string, actor?: string): Promise<void> {
+  async log(action: string, module: string, description: string, actor?: string, db: Pick<Prisma.TransactionClient, 'activityLogs'> = this.prisma): Promise<void> {
     const now = new Date();
-    await this.prisma.activityLogs.create({
+    await db.activityLogs.create({
       data: {
         Action: action,
         Module: module,

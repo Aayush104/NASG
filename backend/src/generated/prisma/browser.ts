@@ -18,6 +18,16 @@ export { Prisma }
 export * as $Enums from './enums.js'
 export * from './enums.js';
 /**
+ * Model WebsitePage
+ * 
+ */
+export type WebsitePage = Prisma.WebsitePageModel
+/**
+ * Model WebsitePageVersion
+ * 
+ */
+export type WebsitePageVersion = Prisma.WebsitePageVersionModel
+/**
  * Model ActivityLogs
  * 
  */

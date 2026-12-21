@@ -1,28 +1,24 @@
+import { useWebsiteContent, WebsiteImage } from '../website-content'
 export function Hero() {
+  const edit = useWebsiteContent("home")
+  if (!edit.show("hero")) return null
+
   return (
     <section className="hero-section" id="home">
       <div className="container hero-grid">
         <div className="hero-copy">
           <div>
-            <p className="eyebrow hero-eyebrow">Nepalese Association of Surgical Gastroenterology</p>
-            <h1>Together for better GI surgery in Nepal</h1>
-            <p className="hero-lead">NASG is the national association of surgical gastroenterologists in Nepal. We bring surgeons, researchers and teachers together to share knowledge, train and improve patient care.</p>
+            <p className="eyebrow hero-eyebrow">{edit.text("hero.nepalese-association-of-surgical-gastroenterology")}</p>
+            <h1>{edit.text("hero.together-for-better-gi-surgery-in-nepal")}</h1>
+            <p className="hero-lead">{edit.text("hero.nasg-is-the-national-association-of-surgical")}</p>
           </div>
           <div className="button-row">
-            <a className="button button-primary" href="/members#apply">Become a member</a>
-            <a className="button button-outline" href="/conference">Register for the conference</a>
+            <a className="button button-primary" href={edit.link("hero.href-members-apply")}>{edit.text("hero.become-a-member")}</a>
+            <a className="button button-outline" href={edit.link("hero.href-conference")}>{edit.text("hero.register-for-the-conference")}</a>
           </div>
         </div>
         <div className="hero-media">
-          <img className="hero-image" src="/assets/hero-conference.png" alt="Clinicians attending a national conference" />
-          <div className="conference-float-card">
-            <span className="card-kicker">Upcoming</span>
-            <h2>12th National Conference</h2>
-            <div className="conference-card-bottom">
-              <span>15–17 November 2026</span>
-              <a href="/conference">View conference details <img src="/assets/chevron-blue.svg" alt="" /></a>
-            </div>
-          </div>
+          <WebsiteImage className="hero-image" src={edit.image("hero.src-assets-hero-conference-png")} alt={edit.text("hero.alt-clinicians-attending-a-national-conference")} />
         </div>
       </div>
     </section>
