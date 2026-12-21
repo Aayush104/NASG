@@ -297,3 +297,22 @@ model EFMigrationsHistory {
 
   @@map("__EFMigrationsHistory")
 }
+
+model WebsiteSection {
+  Key        String   @id
+  Content    Json
+  Revision   Int      @default(1)
+  UpdatedAt  DateTime @updatedAt
+  UpdatedBy  String
+}
+
+model WebsiteEnquiry {
+  Id         Int      @id @default(autoincrement())
+  FirstName  String
+  LastName   String
+  Email      String
+  Phone      String
+  Message    String
+  CreatedAt  DateTime @default(now())
+  ReadAt     DateTime?
+}

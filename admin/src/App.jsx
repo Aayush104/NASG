@@ -18,6 +18,8 @@ import Activity from './pages/Activity';
 import Settings from './pages/Settings';
 
 const Dashboard = lazy(() => import('./pages/Dashboard'));
+const Website = lazy(() => import('./pages/Website'));
+const WebsiteEnquiries = lazy(() => import('./pages/WebsiteEnquiries'));
 
 export default function App() {
   return (
@@ -30,6 +32,8 @@ export default function App() {
         <Route element={<ProtectedRoute />}>
           <Route element={<AppShell />}>
             <Route path="/" element={<Dashboard />} />
+            <Route path="/website" element={<Website />} />
+            <Route path="/website/enquiries" element={<WebsiteEnquiries />} />
             <Route path="/news" element={<News />} />
             <Route path="/news/:id" element={<ContentDetailPage type="news" />} />
             <Route path="/events" element={<ContentPage type="events" />} />

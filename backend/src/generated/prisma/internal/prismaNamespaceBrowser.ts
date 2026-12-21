@@ -68,7 +68,9 @@ export const ModelName = {
   Members: 'Members',
   MembershipTypes: 'MembershipTypes',
   News: 'News',
-  EFMigrationsHistory: 'EFMigrationsHistory'
+  EFMigrationsHistory: 'EFMigrationsHistory',
+  WebsiteSection: 'WebsiteSection',
+  WebsiteEnquiry: 'WebsiteEnquiry'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -394,12 +396,44 @@ export const EFMigrationsHistoryScalarFieldEnum = {
 export type EFMigrationsHistoryScalarFieldEnum = (typeof EFMigrationsHistoryScalarFieldEnum)[keyof typeof EFMigrationsHistoryScalarFieldEnum]
 
 
+export const WebsiteSectionScalarFieldEnum = {
+  Key: 'Key',
+  Content: 'Content',
+  Revision: 'Revision',
+  UpdatedAt: 'UpdatedAt',
+  UpdatedBy: 'UpdatedBy'
+} as const
+
+export type WebsiteSectionScalarFieldEnum = (typeof WebsiteSectionScalarFieldEnum)[keyof typeof WebsiteSectionScalarFieldEnum]
+
+
+export const WebsiteEnquiryScalarFieldEnum = {
+  Id: 'Id',
+  FirstName: 'FirstName',
+  LastName: 'LastName',
+  Email: 'Email',
+  Phone: 'Phone',
+  Message: 'Message',
+  CreatedAt: 'CreatedAt',
+  ReadAt: 'ReadAt'
+} as const
+
+export type WebsiteEnquiryScalarFieldEnum = (typeof WebsiteEnquiryScalarFieldEnum)[keyof typeof WebsiteEnquiryScalarFieldEnum]
+
+
 export const SortOrder = {
   asc: 'asc',
   desc: 'desc'
 } as const
 
 export type SortOrder = (typeof SortOrder)[keyof typeof SortOrder]
+
+
+export const JsonNullValueInput = {
+  JsonNull: JsonNull
+} as const
+
+export type JsonNullValueInput = (typeof JsonNullValueInput)[keyof typeof JsonNullValueInput]
 
 
 export const QueryMode = {
@@ -416,4 +450,13 @@ export const NullsOrder = {
 } as const
 
 export type NullsOrder = (typeof NullsOrder)[keyof typeof NullsOrder]
+
+
+export const JsonNullValueFilter = {
+  DbNull: DbNull,
+  JsonNull: JsonNull,
+  AnyNull: AnyNull
+} as const
+
+export type JsonNullValueFilter = (typeof JsonNullValueFilter)[keyof typeof JsonNullValueFilter]
 

@@ -1,3 +1,4 @@
+import { WebsiteProvider } from './website'
 import './App.css'
 import './Pages.css'
 import { Header } from './components/Header'
@@ -31,7 +32,7 @@ function HomePage() {
   )
 }
 
-function App() {
+function SiteRoutes() {
   const path = window.location.pathname.replace(/\/$/, '') || '/'
   const pages: Record<string, React.ComponentType> = {
     '/about': AboutPage,
@@ -51,4 +52,6 @@ function App() {
   return RoutedPage ? <RoutedPage /> : <HomePage />
 }
 
-export default App
+export default function App() {
+  return <WebsiteProvider><SiteRoutes /></WebsiteProvider>
+}

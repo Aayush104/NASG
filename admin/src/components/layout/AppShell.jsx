@@ -16,6 +16,8 @@ import sidebarToggleIcon from '../../assets/figma/sidebar-toggle.svg';
 import crmMarkIcon from '../../assets/figma/crm-mark.svg';
 
 const contentTabs = [
+  { route: '/website', label: 'Website content', asset: newsIcon, website: true, end: true },
+  { route: '/website/enquiries', label: 'Website enquiries', asset: announcementsIcon, website: true },
   { route: '/news', label: 'News', asset: newsIcon },
   { route: '/events', label: 'Events', asset: eventsIcon },
   { route: '/blogs', label: 'Blogs', asset: blogsIcon },
@@ -30,7 +32,7 @@ const systemTabs = [
 
 const routeLabel = (pathname) => {
   const labels = {
-    '/': 'Dashboard', '/news': 'News', '/events': 'Events', '/blogs': 'Blogs',
+    '/': 'Dashboard', '/website': 'Website content', '/website/enquiries': 'Website enquiries', '/news': 'News', '/events': 'Events', '/blogs': 'Blogs',
     '/announcements': 'Announcement', '/conferences': 'Conferences', '/gallery': 'Gallery',
     '/membership': 'Membership', '/users': 'User Management', '/activity': 'Activity Logs',
   };
@@ -94,7 +96,7 @@ export default function AppShell() {
 
             <section className="figma-nav-group">
               <p className="figma-nav-label">Content</p>
-              {contentTabs.map(tab => <SidebarLink key={tab.route} {...tab} onClick={closeSidebar} />)}
+              {contentTabs.filter(tab => !tab.website || ['Admin', 'Editor'].includes(auth?.role)).map(tab => <SidebarLink key={tab.route} {...tab} onClick={closeSidebar} />)}
             </section>
 
             <section className="figma-nav-group">

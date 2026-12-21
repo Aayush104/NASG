@@ -18,12 +18,14 @@ import { SeedModule } from './seed/seed.module.js';
 import { UploadModule } from './uploads/upload.module.js';
 import { UsersModule } from './users/users.module.js';
 
+import { WebsiteModule } from './website/website.module.js';
+
 @Module({
   imports: [
     ConfigModule.forRoot({ isGlobal: true, validate: validateEnvironment }),
     PrismaModule, AuditModule, AuthModule, SeedModule,
     NewsModule, EventModule, BlogModule, AnnouncementModule, ConferenceModule,
-    GalleryModule, MembershipModule, UsersModule, DashboardModule, ActivityModule, UploadModule,
+    GalleryModule, MembershipModule, UsersModule, DashboardModule, ActivityModule, UploadModule, WebsiteModule,
   ],
   controllers: [HealthController],
 })

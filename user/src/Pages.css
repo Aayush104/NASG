@@ -42,3 +42,16 @@
 .notice-detail>span{display:block;margin-top:2px}.notice-detail .detail-meta{margin-bottom:48px}.notice-detail .organizers{margin-top:34px}.notice-detail .organizers section>h2{margin:0 0 16px;font-size:20px}.notice-detail .organizers section>h2:not(:first-child){margin-top:38px}.notice-detail .two-cols{padding:14px 0;border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0}.notice-detail .committee-line{grid-template-columns:190px 1fr}.reply{padding:64px 0}.reply form{padding:28px;background:#fff;border:1px solid #e2e8f0;border-radius:10px}.reply form h2{font-size:20px}.reply form>p{margin-top:6px;color:#5e636e;font-size:12px}
 @media(max-width:900px){.notice-feature .notice-facts{gap:28px}.notice-list-row>aside{display:none}.notice-detail .committee-line{grid-template-columns:1fr;gap:8px}}
 @media(max-width:580px){.notice-year-row{margin-top:34px}.notice-feature .notice-facts{align-items:flex-start;flex-direction:column;gap:14px}.notice-actions{align-items:stretch;flex-direction:column;width:100%}.notice-actions .button{width:100%}.notice-detail .detail-meta{grid-template-columns:1fr 1fr;gap:18px;margin-bottom:32px}.reply{padding:40px 0}.reply form{padding:20px}.notice-list-row{gap:14px}.notice-list-row h3{font-size:17px}}
+
+.cms-site-status { padding-block: 64px; }
+.cms-site-status button { margin-top: 16px; }
+.cms-supplements { padding-block: 32px; display: grid; gap: 24px; }
+.cms-supplement { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; }
+.cms-supplement > img { width: min(100%, 360px); height: auto; border-radius: 8px; }
+.cms-supplement > div { flex: 1 1 240px; display: grid; gap: 12px; justify-items: start; }
+.cms-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.notice-card h3 > a { color: inherit; }
+.notice-filters button, .album header button { border: 1px solid var(--border); background: #fff; color: var(--text); border-radius: 4px; padding: 8px 12px; cursor: pointer; }
+.notice-filters button[aria-pressed="true"] { background: #1966b2; color: #fff; }
+.album-photo-button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.contact-layout [hidden] { display: none; }

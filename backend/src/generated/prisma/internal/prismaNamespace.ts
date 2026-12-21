@@ -414,7 +414,9 @@ export const ModelName = {
   Members: 'Members',
   MembershipTypes: 'MembershipTypes',
   News: 'News',
-  EFMigrationsHistory: 'EFMigrationsHistory'
+  EFMigrationsHistory: 'EFMigrationsHistory',
+  WebsiteSection: 'WebsiteSection',
+  WebsiteEnquiry: 'WebsiteEnquiry'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -430,7 +432,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "activityLogs" | "announcements" | "aspNetRoleClaims" | "aspNetRoles" | "aspNetUserClaims" | "aspNetUserLogins" | "aspNetUserRoles" | "aspNetUserTokens" | "aspNetUsers" | "blogs" | "conferences" | "events" | "galleryAlbums" | "galleryImages" | "members" | "membershipTypes" | "news" | "eFMigrationsHistory"
+    modelProps: "activityLogs" | "announcements" | "aspNetRoleClaims" | "aspNetRoles" | "aspNetUserClaims" | "aspNetUserLogins" | "aspNetUserRoles" | "aspNetUserTokens" | "aspNetUsers" | "blogs" | "conferences" | "events" | "galleryAlbums" | "galleryImages" | "members" | "membershipTypes" | "news" | "eFMigrationsHistory" | "websiteSection" | "websiteEnquiry"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -1766,6 +1768,154 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         }
       }
     }
+    WebsiteSection: {
+      payload: Prisma.$WebsiteSectionPayload<ExtArgs>
+      fields: Prisma.WebsiteSectionFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.WebsiteSectionFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteSectionPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.WebsiteSectionFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteSectionPayload>
+        }
+        findFirst: {
+          args: Prisma.WebsiteSectionFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteSectionPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.WebsiteSectionFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteSectionPayload>
+        }
+        findMany: {
+          args: Prisma.WebsiteSectionFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteSectionPayload>[]
+        }
+        create: {
+          args: Prisma.WebsiteSectionCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteSectionPayload>
+        }
+        createMany: {
+          args: Prisma.WebsiteSectionCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.WebsiteSectionCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteSectionPayload>[]
+        }
+        delete: {
+          args: Prisma.WebsiteSectionDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteSectionPayload>
+        }
+        update: {
+          args: Prisma.WebsiteSectionUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteSectionPayload>
+        }
+        deleteMany: {
+          args: Prisma.WebsiteSectionDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.WebsiteSectionUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.WebsiteSectionUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteSectionPayload>[]
+        }
+        upsert: {
+          args: Prisma.WebsiteSectionUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteSectionPayload>
+        }
+        aggregate: {
+          args: Prisma.WebsiteSectionAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateWebsiteSection>
+        }
+        groupBy: {
+          args: Prisma.WebsiteSectionGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.WebsiteSectionGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.WebsiteSectionCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.WebsiteSectionCountAggregateOutputType> | number
+        }
+      }
+    }
+    WebsiteEnquiry: {
+      payload: Prisma.$WebsiteEnquiryPayload<ExtArgs>
+      fields: Prisma.WebsiteEnquiryFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.WebsiteEnquiryFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteEnquiryPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.WebsiteEnquiryFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteEnquiryPayload>
+        }
+        findFirst: {
+          args: Prisma.WebsiteEnquiryFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteEnquiryPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.WebsiteEnquiryFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteEnquiryPayload>
+        }
+        findMany: {
+          args: Prisma.WebsiteEnquiryFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteEnquiryPayload>[]
+        }
+        create: {
+          args: Prisma.WebsiteEnquiryCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteEnquiryPayload>
+        }
+        createMany: {
+          args: Prisma.WebsiteEnquiryCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.WebsiteEnquiryCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteEnquiryPayload>[]
+        }
+        delete: {
+          args: Prisma.WebsiteEnquiryDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteEnquiryPayload>
+        }
+        update: {
+          args: Prisma.WebsiteEnquiryUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteEnquiryPayload>
+        }
+        deleteMany: {
+          args: Prisma.WebsiteEnquiryDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.WebsiteEnquiryUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.WebsiteEnquiryUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteEnquiryPayload>[]
+        }
+        upsert: {
+          args: Prisma.WebsiteEnquiryUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$WebsiteEnquiryPayload>
+        }
+        aggregate: {
+          args: Prisma.WebsiteEnquiryAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateWebsiteEnquiry>
+        }
+        groupBy: {
+          args: Prisma.WebsiteEnquiryGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.WebsiteEnquiryGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.WebsiteEnquiryCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.WebsiteEnquiryCountAggregateOutputType> | number
+        }
+      }
+    }
   }
 } & {
   other: {
@@ -2112,12 +2262,44 @@ export const EFMigrationsHistoryScalarFieldEnum = {
 export type EFMigrationsHistoryScalarFieldEnum = (typeof EFMigrationsHistoryScalarFieldEnum)[keyof typeof EFMigrationsHistoryScalarFieldEnum]
 
 
+export const WebsiteSectionScalarFieldEnum = {
+  Key: 'Key',
+  Content: 'Content',
+  Revision: 'Revision',
+  UpdatedAt: 'UpdatedAt',
+  UpdatedBy: 'UpdatedBy'
+} as const
+
+export type WebsiteSectionScalarFieldEnum = (typeof WebsiteSectionScalarFieldEnum)[keyof typeof WebsiteSectionScalarFieldEnum]
+
+
+export const WebsiteEnquiryScalarFieldEnum = {
+  Id: 'Id',
+  FirstName: 'FirstName',
+  LastName: 'LastName',
+  Email: 'Email',
+  Phone: 'Phone',
+  Message: 'Message',
+  CreatedAt: 'CreatedAt',
+  ReadAt: 'ReadAt'
+} as const
+
+export type WebsiteEnquiryScalarFieldEnum = (typeof WebsiteEnquiryScalarFieldEnum)[keyof typeof WebsiteEnquiryScalarFieldEnum]
+
+
 export const SortOrder = {
   asc: 'asc',
   desc: 'desc'
 } as const
 
 export type SortOrder = (typeof SortOrder)[keyof typeof SortOrder]
+
+
+export const JsonNullValueInput = {
+  JsonNull: JsonNull
+} as const
+
+export type JsonNullValueInput = (typeof JsonNullValueInput)[keyof typeof JsonNullValueInput]
 
 
 export const QueryMode = {
@@ -2134,6 +2316,15 @@ export const NullsOrder = {
 } as const
 
 export type NullsOrder = (typeof NullsOrder)[keyof typeof NullsOrder]
+
+
+export const JsonNullValueFilter = {
+  DbNull: DbNull,
+  JsonNull: JsonNull,
+  AnyNull: AnyNull
+} as const
+
+export type JsonNullValueFilter = (typeof JsonNullValueFilter)[keyof typeof JsonNullValueFilter]
 
 
 
@@ -2203,6 +2394,20 @@ export type DecimalFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel,
  */
 export type ListDecimalFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Decimal[]'>
     
+
+
+/**
+ * Reference to a field of type 'Json'
+ */
+export type JsonFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Json'>
+
+
+
+/**
+ * Reference to a field of type 'QueryMode'
+ */
+export type EnumQueryModeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'QueryMode'>
+
 
 
 /**
@@ -2387,6 +2592,8 @@ export type GlobalOmitConfig = {
   membershipTypes?: Prisma.MembershipTypesOmit
   news?: Prisma.NewsOmit
   eFMigrationsHistory?: Prisma.EFMigrationsHistoryOmit
+  websiteSection?: Prisma.WebsiteSectionOmit
+  websiteEnquiry?: Prisma.WebsiteEnquiryOmit
 }
 
 /* Types for Logging */

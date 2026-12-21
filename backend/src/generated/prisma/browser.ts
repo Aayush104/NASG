@@ -107,3 +107,13 @@ export type News = Prisma.NewsModel
  * 
  */
 export type EFMigrationsHistory = Prisma.EFMigrationsHistoryModel
+/**
+ * Model WebsiteSection
+ *
+ */
+export type WebsiteSection = Prisma.WebsiteSectionModel
+/**
+ * Model WebsiteEnquiry
+ *
+ */
+export type WebsiteEnquiry = Prisma.WebsiteEnquiryModel

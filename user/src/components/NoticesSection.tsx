@@ -1,22 +1,20 @@
-const notices = [
-  { date: '04 Sep 2026', status: 'Open', title: 'Early registration for the conference is now open', body: 'Delegates, trainees and invited guests can now register.', open: true },
-  { date: '27 Aug 2026', status: 'Open', title: 'Regional training programme (CME)', body: 'A short learning programme for doctors working across the provinces.', open: true },
-  { date: '12 Aug 2026', status: 'Closed', title: 'New guide on safe surgical practice', body: 'The new practice note shares updated advice on patient safety.', open: false },
-]
-
+import { useSite, mediaUrl, SectionExtras, noticePath } from "../website"
 export function NoticesSection() {
+  const site = useSite()
+  const notices = site.noticesList.visible ? site.noticesList.fields.entries.filter(notice => notice.showOnHome) : []
+  const featured = notices.filter(notice => notice.featured)
   return (
-    <section className="notices-section" id="notices">
+    site.homeNotices.visible ? <><section className="notices-section" id="notices">
       <div className="container">
-        <div className="section-header"><div><h2>Latest notices</h2><p>News and updates from the NASG office.</p></div><a className="inline-link blue-link" href="#notices">See all notices<img src="/assets/notice-chevron.svg" alt="" /></a></div>
-        <article className="featured-notice">
-          <div className="featured-meta"><div><b>Important</b><span>14 September 2026</span></div><div><span>Last date</span><strong>30 November 2026</strong></div></div>
-          <div className="featured-main"><div><h3>Call for abstracts: 12th National Conference</h3><p>Members can send their research, audits and case reports to present at the conference.</p></div><div className="featured-bottom"><span><img src="/assets/notice-clock.svg" alt="" />Last date: 30 Nov 2026</span><a className="inline-link blue-link" href="#notices">Read the notice<img src="/assets/notice-chevron-accent.svg" alt="" /></a></div></div>
-        </article>
+        <div className="section-header"><div><h2>{site.homeNotices.fields.heading}</h2><p>{site.homeNotices.fields.paragraph}</p></div><a className="inline-link blue-link" href={mediaUrl(site.homeNotices.fields.link) || undefined}>{site.homeNotices.fields.linkLabel}<img src="/assets/notice-chevron.svg" alt="" /></a></div>
+        {featured.map(notice => <article className="featured-notice" key={notice.slug}>
+          <div className="featured-meta"><div><b>{notice.status}</b><span>{notice.date}</span></div>{notice.deadline && <div><span>{site.homeNotices.fields.text}</span><strong>{notice.deadline}</strong></div>}</div>
+          <div className="featured-main"><div><h3>{notice.title}</h3><p>{notice.summary}</p></div><div className="featured-bottom"><a className="inline-link blue-link" href={noticePath(notice.slug)}>{site.homeNotices.fields.linkLabel2}<img src="/assets/notice-chevron-accent.svg" alt="" /></a></div></div>
+        </article>)}
         <div className="notice-grid">
-          {notices.map((notice) => <article className="notice-card" key={notice.title}><div className="notice-card-meta"><span>{notice.date}</span><span className={notice.open ? 'status open' : 'status closed'}><img src={notice.open ? '/assets/dot-open.svg' : '/assets/dot-closed.svg'} alt="" />{notice.status}</span></div><h3>{notice.title}</h3><p>{notice.body}</p></article>)}
+          {notices.filter(notice => !notice.featured).map(notice => <article className="notice-card" key={notice.slug}><div className="notice-card-meta"><span>{notice.date}</span><span className="status">{notice.status}</span></div><h3><a href={noticePath(notice.slug)}>{notice.title}</a></h3><p>{notice.summary}</p></article>)}
         </div>
       </div>
-    </section>
+    </section><SectionExtras section={site.homeNotices} /></> : null
   )
 }
