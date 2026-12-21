@@ -120,10 +120,10 @@ export default function AppShell() {
               <SidebarLink route="/gallery" end label="Albums" asset={albumsIcon} onClick={closeSidebar} />
             </section>
 
-            <section className="figma-nav-group">
+            {canEditWebsite && <section className="figma-nav-group">
               <p className="figma-nav-label">Membership</p>
               <SidebarLink route="/membership" end label="Members" asset={membersIcon} onClick={closeSidebar} />
-            </section>
+            </section>}
 
             <section className="figma-nav-group figma-system-group">
               <p className="figma-nav-label">System</p>

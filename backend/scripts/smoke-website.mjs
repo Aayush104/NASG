@@ -35,6 +35,10 @@ try {
   assert.equal((await pool.query('SELECT count(*)::int AS count FROM "WebsitePage" WHERE "Key"=$1', ['home'])).rows[0].count, 0);
   await request(page, 'GET', undefined, 401, false);
   await request(page, 'PUT', { revision: 0, content: draft }, 401, false);
+  for (const path of ['/api/news', '/api/events', '/api/blogs', '/api/announcements', '/api/conferences', '/api/gallery/albums', '/api/membership/members']) {
+    await request(path, 'GET', undefined, 401, false);
+  }
+  await request('/api/news', 'POST', {}, 401, false);
   token = (await request('/api/auth/login', 'POST', { username: 'admin', password: process.env.SMOKE_PASSWORD }, 200, false)).token;
   const adminToken = token;
   const editorEmail = 'nasg-editor-' + Date.now() + '@example.test';
@@ -72,6 +76,10 @@ try {
   await request('/api/users/' + editorId, 'PUT', { fullName: marker, email: editorEmail, role: 'Viewer' });
   token = editorToken;
   await request(page, 'GET', undefined, 403);
+  await request('/api/news');
+  await request('/api/news', 'POST', {}, 403);
+  await request('/api/membership/members', 'GET', undefined, 403);
+  await request('/api/upload', 'POST', undefined, 403);
   console.log('Verified NASG page catalog, authenticated editing, private drafts, publishing, conflicts, restore and public rendering data.');
 } finally {
   if (created) await pool.query('DELETE FROM "WebsitePage" WHERE "Key"=$1', ['home']);

@@ -4,12 +4,12 @@ import type { RequestUser } from '../../common/request-user.js';
 import { failure, success, successMessage } from '../../common/api-response.js';
 import { parseContentStatus, ContentStatus } from '../../common/enums.js';
 import { PaginationQueryDto } from '../../common/pagination.dto.js';
-import { OptionalJwtAuthGuard } from '../../auth/jwt-auth.guard.js';
+import { EditorialRecordsGuard } from '../../auth/jwt-auth.guard.js';
 import { NewsDto } from './news.dto.js';
 import { NewsService } from './news.service.js';
 
 @Controller('api/news')
-@UseGuards(OptionalJwtAuthGuard)
+@UseGuards(EditorialRecordsGuard)
 export class NewsController {
   constructor(private readonly service: NewsService) {}
 

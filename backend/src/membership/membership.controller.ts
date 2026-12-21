@@ -1,5 +1,7 @@
 import { BadRequestException, Body, Controller, Delete, Get, NotFoundException, Param, ParseIntPipe, Patch, Post, Put, Query, UseGuards } from '@nestjs/common';
-import { OptionalJwtAuthGuard } from '../auth/jwt-auth.guard.js';
+import { JwtAuthGuard } from '../auth/jwt-auth.guard.js';
+import { RolesGuard } from '../auth/roles.guard.js';
+import { Roles } from '../common/roles.decorator.js';
 import { failure, success, successMessage } from '../common/api-response.js';
 import { CurrentUser } from '../common/current-user.decorator.js';
 import { PaginationQueryDto } from '../common/pagination.dto.js';
@@ -8,7 +10,8 @@ import { MemberDto, MembershipTypeDto, ReviewMemberDto } from './membership.dto.
 import { MembershipService } from './membership.service.js';
 
 @Controller('api/membership')
-@UseGuards(OptionalJwtAuthGuard)
+@UseGuards(JwtAuthGuard, RolesGuard)
+@Roles('Admin', 'Editor')
 export class MembershipController {
   constructor(private readonly service: MembershipService) {}
   @Get('types') async types() { return success(await this.service.types()); }

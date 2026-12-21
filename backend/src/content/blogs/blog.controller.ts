@@ -1,5 +1,5 @@
 import { BadRequestException, Body, Controller, Delete, Get, NotFoundException, Param, ParseIntPipe, Patch, Post, Put, Query, UseGuards } from '@nestjs/common';
-import { OptionalJwtAuthGuard } from '../../auth/jwt-auth.guard.js';
+import { EditorialRecordsGuard } from '../../auth/jwt-auth.guard.js';
 import { failure, success, successMessage } from '../../common/api-response.js';
 import { CurrentUser } from '../../common/current-user.decorator.js';
 import { ContentStatus, parseContentStatus } from '../../common/enums.js';
@@ -9,7 +9,7 @@ import { BlogDto } from './blog.dto.js';
 import { BlogService } from './blog.service.js';
 
 @Controller('api/blogs')
-@UseGuards(OptionalJwtAuthGuard)
+@UseGuards(EditorialRecordsGuard)
 export class BlogController {
   constructor(private readonly service: BlogService) {}
   @Get() async all(@Query() query: PaginationQueryDto) { return success(await this.service.getAll(query)); }

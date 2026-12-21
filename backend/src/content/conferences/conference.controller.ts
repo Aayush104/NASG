@@ -1,5 +1,5 @@
 import { BadRequestException, Body, Controller, Delete, Get, NotFoundException, Param, ParseBoolPipe, ParseIntPipe, Patch, Post, Put, Query, UseGuards } from '@nestjs/common';
-import { OptionalJwtAuthGuard } from '../../auth/jwt-auth.guard.js';
+import { EditorialRecordsGuard } from '../../auth/jwt-auth.guard.js';
 import { failure, success, successMessage } from '../../common/api-response.js';
 import { CurrentUser } from '../../common/current-user.decorator.js';
 import { ContentStatus, parseContentStatus } from '../../common/enums.js';
@@ -9,7 +9,7 @@ import { ConferenceDto } from './conference.dto.js';
 import { ConferenceService } from './conference.service.js';
 
 @Controller('api/conferences')
-@UseGuards(OptionalJwtAuthGuard)
+@UseGuards(EditorialRecordsGuard)
 export class ConferenceController {
   constructor(private readonly service: ConferenceService) {}
   @Get() async all(@Query() query: PaginationQueryDto) { return success(await this.service.getAll(query)); }
