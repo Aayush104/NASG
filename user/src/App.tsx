@@ -11,7 +11,7 @@ import { NoticesSection } from './components/NoticesSection'
 import { GallerySection } from './components/GallerySection'
 import { ContactSection } from './components/ContactSection'
 import { Footer } from './components/Footer'
-import { AboutPage, CommitteePage, ConferencePage, ContactPage, GalleryPage, MembersPage, NoticeDetailPage, NoticesPage, PresidentMessagePage } from './pages'
+import { AboutPage, CommitteePage, ConferencePage, PreviousConferencePage, ContactPage, GalleryPage, MembersPage, NoticeDetailPage, NoticesPage, PresidentMessagePage } from './pages'
 
 function HomePage() {
   return (
@@ -39,6 +39,7 @@ function SiteRoutes() {
     '/committee': CommitteePage,
     '/members': MembersPage,
     '/conference': ConferencePage,
+    '/conference/2024': PreviousConferencePage,
     '/notices': NoticesPage,
     '/gallery': GalleryPage,
     '/contact': ContactPage,

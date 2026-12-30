@@ -55,3 +55,22 @@
 .notice-filters button[aria-pressed="true"] { background: #1966b2; color: #fff; }
 .album-photo-button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .contact-layout [hidden] { display: none; }
+.conference-page-hero .split img{height:auto;object-fit:contain}
+.conference-back{padding-top:28px;padding-bottom:28px}
+.conference-highlight h1{margin:12px 0 16px;font-size:40px;line-height:1.15}
+.conference-row:hover span,.conference-row:focus-visible span{color:#1966b2;text-decoration:underline}
+.registration-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,340px);align-items:start;gap:40px;margin-top:32px}
+.registration-table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:8px}
+.registration-table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;line-height:1.5}
+.registration-table th,.registration-table td{padding:16px 18px;border-bottom:1px solid var(--border)}
+.registration-table thead{background:#173f65;color:#fff}
+.registration-table td{white-space:nowrap}
+.registration-table tbody th{font-weight:500}
+.registration-table tfoot{background:#edf5fd;color:#173f65;font-weight:600}
+.registration-table tfoot th,.registration-table tfoot td{border-bottom:0}
+.registration-note{margin-top:20px;color:var(--muted);font-size:14px;line-height:1.6}
+.registration-note a{color:#1966b2;text-decoration:underline}
+.registration-poster{display:block;border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.registration-poster img{display:block;width:100%;height:auto}
+#registration,#previous-conferences{scroll-margin-top:24px}
+@media(max-width:900px){.registration-layout{grid-template-columns:1fr;gap:24px}.registration-poster{max-width:420px}.registration-table th,.registration-table td{padding:12px 10px}}

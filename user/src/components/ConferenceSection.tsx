@@ -13,7 +13,7 @@ export function ConferenceSection() {
           <div className="conference-meta">
             <div><span>{site.homeConference.fields.text}</span><strong>{site.homeConference.fields.emphasis}</strong><small>{site.homeConference.fields.caption}</small></div>
             <div><span>{site.homeConference.fields.text2}</span><strong>{site.homeConference.fields.emphasis2}</strong></div>
-            <div className="abstract-date"><span>{site.homeConference.fields.text3}</span><strong>{site.homeConference.fields.emphasis3}</strong><small>{site.homeConference.fields.caption2}</small></div>
+            {site.homeConference.fields.text3 && <div className="abstract-date"><span>{site.homeConference.fields.text3}</span><strong>{site.homeConference.fields.emphasis3}</strong><small>{site.homeConference.fields.caption2}</small></div>}
           </div>
           <div className="conference-actions">
             <a className="button button-primary" href={mediaUrl(site.homeConference.fields.link) || undefined}><img src="/assets/ticket.svg" alt="" />{site.homeConference.fields.linkLabel}</a>

@@ -99,15 +99,60 @@ export function MembersPage() {
   </Page>
 }
 
+function CurrentRegistrationFees() {
+  const { conferenceRegistration: section } = useSite()
+  const fields = section.fields
+  if (!section.visible) return null
+
+  return <>
+    <section className="fee-section container" id="registration">
+      <div className="section-title-row">
+        <div><p className="page-kicker">{fields.eyebrow}</p><h2>{fields.heading}</h2><span>{fields.text}</span></div>
+      </div>
+      <div className="registration-layout">
+        <div>
+          <div className="registration-table-wrap">
+            <table className="registration-table" aria-label={fields.heading}>
+              <thead><tr><th scope="col">{fields.categoryLabel}</th><th scope="col">{fields.nationalLabel}</th><th scope="col">{fields.indianLabel}</th></tr></thead>
+              <tbody>{fields.fees.map(row => <tr key={row.category}><th scope="row">{row.category}</th><td>{row.nationalFee}</td><td>{row.indianFee}</td></tr>)}</tbody>
+              <tfoot><tr><th scope="row">{fields.foreignLabel}</th><td colSpan={2}>{fields.foreignFee}</td></tr></tfoot>
+            </table>
+          </div>
+          <div className="registration-note">
+            <p>{fields.hotelNote}</p>
+            <p>{fields.contactName} · <a href={`tel:${fields.contactPhone.replace(/[^+0-9]/g, '')}`}>{fields.contactPhone}</a></p>
+          </div>
+        </div>
+        {fields.image && <a className="registration-poster" href={mediaUrl(fields.image)} target="_blank" rel="noreferrer"><MediaImage src={fields.image} alt={fields.altText} loading="lazy" /></a>}
+      </div>
+    </section>
+    <SectionExtras section={section} />
+  </>
+}
+
 export function ConferencePage() {
   const site = useSite()
 
+  useEffect(() => {
+    const section = window.location.hash.slice(1)
+    if (section) document.getElementById(section)?.scrollIntoView()
+  }, [])
+
   return <Page>{site.conferenceIntro.visible && <><section className="conference-page-hero"><div className="container split"><div><p className="page-kicker">{site.conferenceIntro.fields.eyebrow}</p><h1>{site.conferenceIntro.fields.title}</h1><p>{site.conferenceIntro.fields.paragraph}</p><aside>{site.conferenceIntro.fields.text}</aside></div><MediaImage src={site.conferenceIntro.fields.image} alt={site.conferenceIntro.fields.altText}/></div></section><SectionExtras section={site.conferenceIntro} /></>}
     {site.conferencePurpose.visible && <><section className="conference-intro container"><p className="page-kicker">{site.conferencePurpose.fields.eyebrow}</p><h2>{site.conferencePurpose.fields.heading}</h2><p>{site.conferencePurpose.fields.paragraph}</p><div className="three-cols"><article><h3>{site.conferencePurpose.fields.heading2}</h3><p>{site.conferencePurpose.fields.paragraph2}</p></article><article><h3>{site.conferencePurpose.fields.heading3}</h3><p>{site.conferencePurpose.fields.paragraph3}</p></article><article><h3>{site.conferencePurpose.fields.heading4}</h3><p>{site.conferencePurpose.fields.paragraph4}</p></article></div></section><SectionExtras section={site.conferencePurpose} /></>}
-    {site.conferenceHighlights.visible && <><section className="soft-block conference-highlight"><div className="container"><p className="page-kicker">{site.conferenceHighlights.fields.eyebrow}</p><h2>{site.conferenceHighlights.fields.heading}</h2><h3>{site.conferenceHighlights.fields.heading2}</h3><div className="event-meta"><span><small>{site.conferenceHighlights.fields.caption}</small>{site.conferenceHighlights.fields.text}</span><span><small>{site.conferenceHighlights.fields.caption2}</small>{site.conferenceHighlights.fields.text2}</span></div><div className="highlight-grid"><div><h3>{site.conferenceHighlights.fields.heading3}</h3>{site.conferenceHighlights.fields.highlights.map(({text})=><p key={text}>◆ {text}</p>)}</div><aside><h3>{site.conferenceHighlights.fields.heading4}</h3><p>{site.conferenceHighlights.fields.paragraph}</p></aside></div></div></section><SectionExtras section={site.conferenceHighlights} /></>}
+    <CurrentRegistrationFees />
+    {site.conferenceHistory.visible && <><section className="conference-table container" id="previous-conferences"><p className="page-kicker">{site.conferenceHistory.fields.eyebrow}</p><h2>{site.conferenceHistory.fields.heading}</h2><a className="conference-row" href={mediaUrl(site.conferenceHistory.fields.link2) || undefined}><b>{site.conferenceHistory.fields.emphasis}</b><span>{site.conferenceHistory.fields.text}</span><small>{site.conferenceHistory.fields.caption}</small></a><a className="conference-row" href={mediaUrl(site.conferenceHistory.fields.link) || undefined}><b>{site.conferenceHistory.fields.emphasis2}</b><span>{site.conferenceHistory.fields.text2}</span><small>{site.conferenceHistory.fields.caption2}</small></a></section><SectionExtras section={site.conferenceHistory} /></>}
+  </Page>
+}
+
+export function PreviousConferencePage() {
+  const site = useSite()
+
+  return <Page>
+    <div className="container conference-back"><a className="inline-link" href="/conference">← Back to upcoming conference</a></div>
+    {site.conferenceHighlights.visible && <><section className="soft-block conference-highlight"><div className="container"><p className="page-kicker">{site.conferenceHighlights.fields.eyebrow}</p><h1>{site.conferenceHighlights.fields.heading}</h1><h3>{site.conferenceHighlights.fields.heading2}</h3><div className="event-meta"><span><small>{site.conferenceHighlights.fields.caption}</small>{site.conferenceHighlights.fields.text}</span><span><small>{site.conferenceHighlights.fields.caption2}</small>{site.conferenceHighlights.fields.text2}</span></div><div className="highlight-grid"><div><h3>{site.conferenceHighlights.fields.heading3}</h3>{site.conferenceHighlights.fields.highlights.map(({text})=><p key={text}>◆ {text}</p>)}</div><aside><h3>{site.conferenceHighlights.fields.heading4}</h3><p>{site.conferenceHighlights.fields.paragraph}</p></aside></div></div></section><SectionExtras section={site.conferenceHighlights} /></>}
     {site.conferenceFees.visible && <><section className="fee-section container"><div className="section-title-row"><div><p className="page-kicker">{site.conferenceFees.fields.eyebrow}</p><h2>{site.conferenceFees.fields.heading}</h2><span>{site.conferenceFees.fields.text}</span></div><b>{site.conferenceFees.fields.emphasis}</b></div><div className="fee-table"><div className="fee-head"><span>{site.conferenceFees.fields.text2}</span><span>{site.conferenceFees.fields.text3}<br/><small>{site.conferenceFees.fields.caption}</small></span><span>{site.conferenceFees.fields.text4}<br/><small>{site.conferenceFees.fields.caption2}</small></span><span>{site.conferenceFees.fields.text5}</span></div>{site.conferenceFees.fields.fees.map(r=><div className="fee-row" key={r.category}><span>{r.category}</span><span>{r.earlyBird}</span><span>{r.regular}</span><span>{r.late}</span></div>)}</div></section><SectionExtras section={site.conferenceFees} /></>}
     {site.conferenceAbstracts.visible && <><section className="abstract-section"><div className="container"><div className="section-title-row"><div><p className="page-kicker">{site.conferenceAbstracts.fields.eyebrow}</p><h2>{site.conferenceAbstracts.fields.heading}</h2><span>{site.conferenceAbstracts.fields.text}</span></div><b>{site.conferenceAbstracts.fields.emphasis}<strong>{site.conferenceAbstracts.fields.emphasis2}</strong></b></div><div className="abstract-grid"><article><h3>{site.conferenceAbstracts.fields.heading2}</h3><ul><li>{site.conferenceAbstracts.fields.listItem}</li><li>{site.conferenceAbstracts.fields.listItem2}</li><li>{site.conferenceAbstracts.fields.listItem3}</li><li>{site.conferenceAbstracts.fields.listItem4}</li></ul><h3>{site.conferenceAbstracts.fields.heading3}</h3><ul><li>{site.conferenceAbstracts.fields.listItem5}</li><li>{site.conferenceAbstracts.fields.listItem6}</li></ul><h3>{site.conferenceAbstracts.fields.heading4}</h3><ul><li>{site.conferenceAbstracts.fields.listItem7}</li><li>{site.conferenceAbstracts.fields.listItem8}</li></ul></article><article><h3>{site.conferenceAbstracts.fields.heading5}</h3><p>{site.conferenceAbstracts.fields.paragraph}</p><h3>{site.conferenceAbstracts.fields.heading6}</h3><ul><li>{site.conferenceAbstracts.fields.listItem9}</li><li>{site.conferenceAbstracts.fields.listItem10}</li></ul><h3>{site.conferenceAbstracts.fields.heading7}</h3><ul><li>{site.conferenceAbstracts.fields.listItem11}</li><li>{site.conferenceAbstracts.fields.listItem12}</li><li>{site.conferenceAbstracts.fields.listItem13}</li></ul></article></div></div></section><SectionExtras section={site.conferenceAbstracts} /></>}
-    {site.conferenceHistory.visible && <><section className="conference-table container"><p className="page-kicker">{site.conferenceHistory.fields.eyebrow}</p><h2>{site.conferenceHistory.fields.heading}</h2><div className="conference-row"><b>{site.conferenceHistory.fields.emphasis}</b><span>{site.conferenceHistory.fields.text}</span><small>{site.conferenceHistory.fields.caption}</small></div><a className="conference-row" href={mediaUrl(site.conferenceHistory.fields.link) || undefined}><b>{site.conferenceHistory.fields.emphasis2}</b><span>{site.conferenceHistory.fields.text2}</span><small>{site.conferenceHistory.fields.caption2}</small></a></section><SectionExtras section={site.conferenceHistory} /></>}
   </Page>
 }
 

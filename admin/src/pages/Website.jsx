@@ -17,6 +17,11 @@ const labelOverrides = {
   image: 'Image',
   showOnHome: 'Show on homepage',
   supplements: 'Additional content blocks',
+  nationalFee: 'National delegate fee',
+  indianFee: 'Indian delegate fee',
+  foreignFee: 'Foreign delegate fee',
+  hotelNote: 'Hotel rate and meal plan',
+  link2: 'Secondary link',
 };
 
 function labelFor(key) {
@@ -101,7 +106,7 @@ function ListField({ name, value, template, onChange, onUploading, supplementTem
     {value.length === 0 && <p>No entries yet.</p>}
     {value.map((item, index) => (
       <details key={index} className="website-item">
-        <summary>{item.title || item.label || item.name || item.term || item.heading || item.text?.slice(0, 75) || `Item ${index + 1}`}</summary>
+        <summary>{item.title || item.label || item.name || item.term || item.heading || item.category || item.text?.slice(0, 75) || `Item ${index + 1}`}</summary>
         <div className="website-item-body">
           <RecordFields values={item} template={itemTemplate} onUploading={onUploading} supplementTemplate={supplementTemplate}
             onChange={update => onChange(items => items.map((entry, i) => i === index ? update(entry) : entry))} />

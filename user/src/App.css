@@ -256,3 +256,10 @@
   .footer-bottom { padding: 20px 0; align-items: flex-start; flex-direction: column; gap: 16px; }
   .footer-bottom > div { flex-direction: column; gap: 8px; }
 }
+.conference-section{height:auto}
+.conference-feature{height:auto;align-items:center}
+.conference-details{height:auto}
+.conference-photo{height:auto;min-height:0;object-fit:contain;margin-top:0}
+.conference-meta{height:auto}
+.conference-meta strong{white-space:normal}
+.past-events{height:auto}
