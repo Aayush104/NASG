@@ -56,6 +56,7 @@
 .album-photo-button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .contact-layout [hidden] { display: none; }
 .conference-page-hero .split img{height:auto;object-fit:contain}
+.conference-register{margin-top:24px}
 .conference-back{padding-top:28px;padding-bottom:28px}
 .conference-highlight h1{margin:12px 0 16px;font-size:40px;line-height:1.15}
 .conference-row:hover span,.conference-row:focus-visible span{color:#1966b2;text-decoration:underline}
